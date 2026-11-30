@@ -405153,3 +405153,13 @@ Last fills (472 total):
 2026-11-27T16:00:00-05:00   GILD SELL -0.405111 177.00   -71.70 0.0179    0.0000
 2026-11-27T16:00:00-05:00    YUM SELL -0.426468 166.97   -71.21 0.0356    0.0000
 2026-11-27T16:00:00-05:00    AFL SELL -0.556951 127.44   -70.98 0.0355    0.0000
+===== 2026-11-30 18:07 UTC alpaca-submit run 46480484101 =====
+
+1 Failed download:
+['BRK-B']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-11-27
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-11-30 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
