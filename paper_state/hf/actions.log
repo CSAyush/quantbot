@@ -405627,3 +405627,55 @@ Last fills (486 total):
 2026-11-30T16:00:00-05:00    PGR SELL -0.175799 231.66   -40.73 0.0204    0.0000
 2026-11-30T16:00:00-05:00   ADSK SELL -0.167502 241.56   -40.46 0.0202    0.0000
 2026-11-30T16:00:00-05:00    LVS SELL -1.041098  38.77   -40.36 0.0202    0.0000
+===== 2026-12-01 07:41 UTC run 46600306801 (schedule) =====
+
+=== account 'live' ===
+Session 2026-11-30 16:00 already processed (last: 2026-11-30T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-11-30 16:00 already processed (last: 2026-11-30T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-11-30 16:00 already processed (last: 2026-11-30T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-11-30 16:00 already processed (last: 2026-11-30T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     124
+Equity:       $969.71  (start $1,000.00)
+P&L:          $-30.29 (-3.03%)
+SPY B&H same period: -3.79%
+Costs paid:   $11.55
+Realized:     Sharpe -0.75 | MaxDD -13.88% | days 62 | avg |daily| 0.78%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.088% | daily sd 0.814% | positive days 65% | Sharpe 1.60 | MaxDD -14.5% | typical exposure 22%
+  after 62 days: live -3.02% vs expected +5.44% +/- 12.82%  (z = -1.32) -> inside the 2-sigma band
+  live positive days 66% (expected 65%) | live daily sd 1.227% (expected 0.814%)
+  days of live data before a Sharpe of 1.60 is distinguishable from 0 at 2 sigma: ~396 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Flat (100% cash).
+
+Last fills (486 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-11-30T09:30:00-05:00     VZ  BUY  1.498087  47.26    70.80 0.0177    0.0731
+2026-11-30T16:00:00-05:00     VZ SELL -1.498087  47.25   -70.78 0.0177    0.0000
+2026-11-30T16:00:00-05:00      T SELL -2.576427  23.10   -59.52 0.0149    0.0000
+2026-11-30T16:00:00-05:00   NFLX SELL -0.504986  61.58   -31.10 0.0078    0.0000
+2026-11-30T16:00:00-05:00   ADBE SELL -0.136032 226.43   -30.80 0.0077    0.0000
+2026-11-30T16:00:00-05:00    MRK SELL -0.214816 142.16   -30.54 0.0076    0.0000
+2026-11-30T16:00:00-05:00    ACN SELL -0.100736 238.35   -24.01 0.0060    0.0000
+2026-11-30T16:00:00-05:00    CRM SELL -0.114199 193.56   -22.10 0.0055    0.0000
+2026-11-30T16:00:00-05:00   FICO SELL -0.059372 707.19   -41.99 0.0210    0.0000
+2026-11-30T16:00:00-05:00    ACN SELL -0.174985 238.35   -41.71 0.0104    0.0000
+2026-11-30T16:00:00-05:00    YUM SELL -0.251228 164.62   -41.36 0.0207    0.0000
+2026-11-30T16:00:00-05:00    PGR SELL -0.175799 231.66   -40.73 0.0204    0.0000
+2026-11-30T16:00:00-05:00   ADSK SELL -0.167502 241.56   -40.46 0.0202    0.0000
+2026-11-30T16:00:00-05:00    LVS SELL -1.041098  38.77   -40.36 0.0202    0.0000
