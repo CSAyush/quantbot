@@ -407328,3 +407328,15 @@ Last fills (507 total):
 2026-12-02T09:30:00-05:00   FTNT  BUY  0.062771 143.450     9.00 0.0045     0.009
 2026-12-02T09:30:00-05:00   INTC  BUY  0.148101  60.800     9.00 0.0023     0.009
 2026-12-02T09:30:00-05:00    TGT  BUY  0.053196 169.270     9.00 0.0045     0.009
+===== 2026-12-02 18:16 UTC alpaca-submit run 46937486519 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-01
+[paper] today's open set from the 09:30 1m bar for 97/98 names
+[alpaca] BRK-B order qb-20261202-0930-BRK-B-0846 not filled (OrderStatus.EXPIRED)
+[alpaca] GOOG order qb-20261202-0930-GOOG-0846 not filled (OrderStatus.EXPIRED)
+[alpaca] GOOGL order qb-20261202-0930-GOOGL-0846 not filled (OrderStatus.EXPIRED)
+[alpaca] INTC order qb-20261202-0930-INTC-0846 not filled (OrderStatus.EXPIRED)
+[alpaca] ORCL order qb-20261202-0930-ORCL-0846 not filled (OrderStatus.EXPIRED)
+2026-12-02 09:30 RECONCILE: 0 fills | equity $9,921.59
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-02 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)

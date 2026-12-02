@@ -466,3 +466,10 @@
 [2026-12-02 07:25:18 EST] QUEUE for 2026-12-02: 0 orders (equity est $9,921.59)
 [2026-12-02 07:35:47 EST] QUEUE for 2026-12-02: 0 orders (equity est $9,921.59)
 [2026-12-02 08:46:36 EST] 2026-12-02 09:30 SUBMIT open: 5 opg orders (equity est $9,921.59, live px for 98 names)
+[2026-12-02 13:16:43 EST] [alpaca] BRK-B order qb-20261202-0930-BRK-B-0846 not filled (OrderStatus.EXPIRED)
+[2026-12-02 13:16:43 EST] [alpaca] GOOG order qb-20261202-0930-GOOG-0846 not filled (OrderStatus.EXPIRED)
+[2026-12-02 13:16:43 EST] [alpaca] GOOGL order qb-20261202-0930-GOOGL-0846 not filled (OrderStatus.EXPIRED)
+[2026-12-02 13:16:43 EST] [alpaca] INTC order qb-20261202-0930-INTC-0846 not filled (OrderStatus.EXPIRED)
+[2026-12-02 13:16:43 EST] [alpaca] ORCL order qb-20261202-0930-ORCL-0846 not filled (OrderStatus.EXPIRED)
+[2026-12-02 13:16:43 EST] 2026-12-02 09:30 RECONCILE: 0 fills | equity $9,921.59
+[2026-12-02 13:16:44 EST] 2026-12-02 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
