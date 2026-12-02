@@ -406820,3 +406820,149 @@ Last fills (500 total):
 2026-12-01T16:00:00-05:00   CSCO SELL -0.050259 101.68    -5.11 0.0013       0.0
 ===== 2026-12-02 14:32 UTC alpaca-submit run 46903661600 =====
 09:32 ET: open orders were already submitted earlier; nothing to do.
+===== 2026-12-02 15:02 UTC run 46909612665 (schedule) =====
+
+1 Failed download:
+['PANW']: OperationalError('database is locked')
+$WBD: possibly delisted; no price data found  (period=1d)
+$KVUE: possibly delisted; no price data found  (period=1d)
+
+2 Failed downloads:
+['WBD', 'KVUE']: possibly delisted; no price data found  (period=1d)
+
+=== account 'live' ===
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-01
+[paper] today's open set from the 09:30 1m bar for 97/98 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-02 09:30 | equity $968.22 | cash $798.44 | long 18% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+  NVDA  BUY 0.065395 152.920    10.00 0.0025    0.0103
+   AMD  BUY 0.023393 453.925    10.62 0.0027    0.0110
+  INTC  BUY 0.221481  60.800    13.47 0.0034    0.0139
+  ORCL  BUY 0.157237 107.530    16.91 0.0042    0.0175
+  QCOM  BUY 0.109698 168.080    18.44 0.0046    0.0190
+    GS  BUY 0.034059 840.000    28.61 0.0072    0.0295
+ BRK-B  BUY 0.125926 569.735    71.74 0.0179    0.0741
+ticker  shares  value  weight
+   AMD  0.0234  10.62  0.0110
+ BRK-B  0.1259  71.74  0.0741
+    GS  0.0341  28.61  0.0295
+  INTC  0.2215  13.47  0.0139
+  NVDA  0.0654  10.00  0.0103
+  ORCL  0.1572  16.91  0.0175
+  QCOM  0.1097  18.44  0.0190
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-01
+[paper] today's open set from the 09:30 1m bar for 97/98 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-02 09:30 | equity $955.30 | cash $787.78 | long 18% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+  NVDA  BUY 0.064523 152.920     9.87 0.0025    0.0103
+   AMD  BUY 0.023080 453.925    10.48 0.0026    0.0110
+  INTC  BUY 0.218525  60.800    13.29 0.0033    0.0139
+  ORCL  BUY 0.155138 107.530    16.68 0.0042    0.0175
+  QCOM  BUY 0.108235 168.080    18.19 0.0045    0.0190
+    GS  BUY 0.033605 840.000    28.23 0.0071    0.0295
+ BRK-B  BUY 0.124246 569.735    70.79 0.0177    0.0741
+ticker  shares  value  weight
+   AMD  0.0231  10.48  0.0110
+ BRK-B  0.1242  70.79  0.0741
+    GS  0.0336  28.23  0.0295
+  INTC  0.2185  13.29  0.0139
+  NVDA  0.0645   9.87  0.0103
+  ORCL  0.1551  16.68  0.0175
+  QCOM  0.1082  18.19  0.0190
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-01
+[paper] today's open set from the 09:30 1m bar for 97/98 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-02 09:30 | equity $956.82 | cash $896.54 | long 6% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+   AMD  BUY 0.018971 453.925     8.61 0.0022     0.009
+ BRK-B  BUY 0.015115 569.735     8.61 0.0022     0.009
+    GS  BUY 0.010252 840.000     8.61 0.0022     0.009
+  INTC  BUY 0.141635  60.800     8.61 0.0022     0.009
+  NVDA  BUY 0.056313 152.920     8.61 0.0022     0.009
+  ORCL  BUY 0.080084 107.530     8.61 0.0022     0.009
+  QCOM  BUY 0.051234 168.080     8.61 0.0022     0.009
+ticker  shares  value  weight
+   AMD  0.0190   8.61   0.009
+ BRK-B  0.0151   8.61   0.009
+    GS  0.0103   8.61   0.009
+  INTC  0.1416   8.61   0.009
+  NVDA  0.0563   8.61   0.009
+  ORCL  0.0801   8.61   0.009
+  QCOM  0.0512   8.61   0.009
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-01
+[paper] today's open set from the 09:30 1m bar for 337/339 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-02 09:30 | equity $1,000.51 | cash $928.84 | long 7% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+ BRK-B  BUY 0.015805 569.735      9.0 0.0023     0.009
+   CCL  BUY 0.307743  29.260      9.0 0.0045     0.009
+  COIN  BUY 0.083887 107.342      9.0 0.0045     0.009
+  CRWD  BUY 0.039490 228.020      9.0 0.0045     0.009
+  FTNT  BUY 0.062771 143.450      9.0 0.0045     0.009
+  INTC  BUY 0.148101  60.800      9.0 0.0023     0.009
+   TGT  BUY 0.053196 169.270      9.0 0.0045     0.009
+ticker  shares  value  weight
+   AMD  0.0089   4.04  0.0040
+ BRK-B  0.0158   9.00  0.0090
+   CCL  0.3077   9.00  0.0090
+  COIN  0.0839   9.00  0.0090
+  CRWD  0.0395   9.00  0.0090
+  FTNT  0.0628   9.00  0.0090
+  HOOD  0.0632   4.59  0.0046
+  INTC  0.1481   9.00  0.0090
+   TGT  0.0532   9.00  0.0090
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     127
+Equity:       $968.22  (start $1,000.00)
+P&L:          $-31.78 (-3.18%)
+SPY B&H same period: -3.13%
+Costs paid:   $11.73
+Realized:     Sharpe -0.77 | MaxDD -13.88% | days 64 | avg |daily| 0.76%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.088% | daily sd 0.814% | positive days 65% | Sharpe 1.60 | MaxDD -14.5% | typical exposure 22%
+  after 64 days: live -3.16% vs expected +5.62% +/- 13.02%  (z = -1.35) -> inside the 2-sigma band
+  live positive days 66% (expected 65%) | live daily sd 1.207% (expected 0.814%)
+  days of live data before a Sharpe of 1.60 is distinguishable from 0 at 2 sigma: ~396 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  AMD        0.0234 sh
+  BRK-B      0.1259 sh
+  GS         0.0341 sh
+  INTC       0.2215 sh
+  NVDA       0.0654 sh
+  ORCL       0.1572 sh
+  QCOM       0.1097 sh
+
+Last fills (507 total):
+                  session ticker side    shares   price  dollars   cost  target_w
+2026-12-01T16:00:00-05:00   PANW SELL -0.043989 397.570   -17.49 0.0044    0.0000
+2026-12-02T09:30:00-05:00   NVDA  BUY  0.065395 152.920    10.00 0.0025    0.0103
+2026-12-02T09:30:00-05:00    AMD  BUY  0.023393 453.925    10.62 0.0027    0.0110
+2026-12-02T09:30:00-05:00   INTC  BUY  0.221481  60.800    13.47 0.0034    0.0139
+2026-12-02T09:30:00-05:00   ORCL  BUY  0.157237 107.530    16.91 0.0042    0.0175
+2026-12-02T09:30:00-05:00   QCOM  BUY  0.109698 168.080    18.44 0.0046    0.0190
+2026-12-02T09:30:00-05:00     GS  BUY  0.034059 840.000    28.61 0.0072    0.0295
+2026-12-02T09:30:00-05:00  BRK-B  BUY  0.125926 569.735    71.74 0.0179    0.0741
+2026-12-02T09:30:00-05:00    CCL  BUY  0.307743  29.260     9.00 0.0045     0.009
+2026-12-02T09:30:00-05:00   COIN  BUY  0.083887 107.342     9.00 0.0045     0.009
+2026-12-02T09:30:00-05:00   CRWD  BUY  0.039490 228.020     9.00 0.0045     0.009
+2026-12-02T09:30:00-05:00   FTNT  BUY  0.062771 143.450     9.00 0.0045     0.009
+2026-12-02T09:30:00-05:00   INTC  BUY  0.148101  60.800     9.00 0.0023     0.009
+2026-12-02T09:30:00-05:00    TGT  BUY  0.053196 169.270     9.00 0.0045     0.009
