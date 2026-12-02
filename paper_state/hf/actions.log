@@ -406818,3 +406818,5 @@ Last fills (500 total):
 2026-12-01T16:00:00-05:00   ORLY SELL -0.302716  92.65   -28.05 0.0140       0.0
 2026-12-01T16:00:00-05:00    MCD SELL -0.102817 271.82   -27.95 0.0070       0.0
 2026-12-01T16:00:00-05:00   CSCO SELL -0.050259 101.68    -5.11 0.0013       0.0
+===== 2026-12-02 14:32 UTC alpaca-submit run 46903661600 =====
+09:32 ET: open orders were already submitted earlier; nothing to do.
