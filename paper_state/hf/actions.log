@@ -408217,3 +408217,9 @@ Last fills (520 total):
 [alpaca] live prices for 98/98 names
 [paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
 2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
+===== 2026-12-03 20:33 UTC alpaca-submit run 47197075054 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-02
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
