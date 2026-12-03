@@ -408205,3 +408205,9 @@ Last fills (520 total):
 2026-12-02T16:00:00-05:00   COIN SELL -0.083887 108.10    -9.07 0.0045     0.000
 2026-12-02T16:00:00-05:00    CCL SELL -0.307743  29.20    -8.99 0.0045     0.000
 2026-12-02T16:00:00-05:00   INTC SELL -0.148101  60.50    -8.96 0.0022     0.000
+===== 2026-12-03 20:12 UTC alpaca-submit run 47193225582 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-02
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
