@@ -408147,3 +408147,61 @@ Last fills (520 total):
 2026-12-02T16:00:00-05:00   COIN SELL -0.083887 108.10    -9.07 0.0045     0.000
 2026-12-02T16:00:00-05:00    CCL SELL -0.307743  29.20    -8.99 0.0045     0.000
 2026-12-02T16:00:00-05:00   INTC SELL -0.148101  60.50    -8.96 0.0022     0.000
+===== 2026-12-03 20:10 UTC run 47192785262 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-03 09:30 already processed (last: 2026-12-03T09:30:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-03 09:30 already processed (last: 2026-12-03T09:30:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-03 09:30 already processed (last: 2026-12-03T09:30:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-03 09:30 already processed (last: 2026-12-03T09:30:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     129
+Equity:       $969.03  (start $1,000.00)
+P&L:          $-30.97 (-3.10%)
+SPY B&H same period: -3.76%
+Costs paid:   $11.78
+Realized:     Sharpe -0.75 | MaxDD -13.88% | days 65 | avg |daily| 0.75%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.088% | daily sd 0.814% | positive days 65% | Sharpe 1.60 | MaxDD -14.5% | typical exposure 22%
+  after 65 days: live -3.08% vs expected +5.70% +/- 13.12%  (z = -1.34) -> inside the 2-sigma band
+  live positive days 66% (expected 65%) | live daily sd 1.198% (expected 0.814%)
+  days of live data before a Sharpe of 1.60 is distinguishable from 0 at 2 sigma: ~396 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  ABT        0.0599 sh
+  ADBE       0.0261 sh
+  CMCSA      0.2885 sh
+  CVX        0.0366 sh
+  VZ         0.2647 sh
+  WFC        0.0984 sh
+
+Last fills (520 total):
+                  session ticker side    shares   price  dollars   cost  target_w
+2026-12-02T16:00:00-05:00    AMD SELL -0.023393 457.750   -10.71 0.0027    0.0000
+2026-12-02T16:00:00-05:00   NVDA SELL -0.065395 151.720    -9.92 0.0025    0.0000
+2026-12-03T09:30:00-05:00   ADBE  BUY  0.026077 215.660     5.62 0.0014    0.0058
+2026-12-03T09:30:00-05:00    ABT  BUY  0.059931 102.520     6.14 0.0015    0.0063
+2026-12-03T09:30:00-05:00  CMCSA  BUY  0.288456  24.782     7.15 0.0018    0.0074
+2026-12-03T09:30:00-05:00    CVX  BUY  0.036635 211.530     7.75 0.0019    0.0080
+2026-12-03T09:30:00-05:00    WFC  BUY  0.098394  79.850     7.86 0.0020    0.0081
+2026-12-03T09:30:00-05:00     VZ  BUY  0.264683  47.300    12.52 0.0031    0.0129
+2026-12-02T16:00:00-05:00    TGT SELL -0.053196 176.26    -9.38 0.0047     0.000
+2026-12-02T16:00:00-05:00   FTNT SELL -0.062771 147.84    -9.28 0.0046     0.000
+2026-12-02T16:00:00-05:00  BRK-B SELL -0.015805 575.96    -9.10 0.0023     0.000
+2026-12-02T16:00:00-05:00   COIN SELL -0.083887 108.10    -9.07 0.0045     0.000
+2026-12-02T16:00:00-05:00    CCL SELL -0.307743  29.20    -8.99 0.0045     0.000
+2026-12-02T16:00:00-05:00   INTC SELL -0.148101  60.50    -8.96 0.0022     0.000
