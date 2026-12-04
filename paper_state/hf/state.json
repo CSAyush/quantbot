@@ -1,9 +1,15 @@
 {
-  "cash": 969.2940029243324,
+  "cash": 916.5887442640807,
   "starting_cash": 1000,
   "profile": "sharpe2",
   "inception": "2026-09-01T16:00:00-04:00",
-  "positions": {},
-  "last_session": "2026-12-03T16:00:00-05:00",
-  "sessions_processed": 130
+  "positions": {
+    "INTC": 0.09878117226224858,
+    "AVGO": 0.02205298334651748,
+    "ORCL": 0.0764437513364662,
+    "QCOM": 0.05105504073031059,
+    "MSFT": 0.05148096505149578
+  },
+  "last_session": "2026-12-04T09:30:00-05:00",
+  "sessions_processed": 131
 }
