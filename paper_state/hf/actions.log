@@ -408806,3 +408806,10 @@ Last fills (526 total):
 ===== 2026-12-04 11:34 UTC alpaca-submit run 47326236337 =====
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-03
 QUEUE for 2026-12-04: 0 orders (equity est $9,921.59)
+===== 2026-12-04 14:13 UTC alpaca-submit run 47351476598 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-03
+[alpaca] live prices for 98/98 names
+2026-12-04 09:30 SUBMIT open: 3 opg orders (equity est $9,921.59, live px for 98 names)
+   INTC   buy     1 sh @~59.67  target 0.006
+   MSFT   buy     1 sh @~458.03  target 0.023
+   ORCL   buy     1 sh @~102.37  target 0.008
