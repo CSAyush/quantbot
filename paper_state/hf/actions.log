@@ -408537,3 +408537,6 @@ Last fills (526 total):
 2026-12-02T16:00:00-05:00   INTC SELL -0.148101  60.50    -8.96 0.0022     0.000
 ===== 2026-12-03 22:09 UTC alpaca-submit run 47214103943 =====
 17:09 ET is well past the close window; nothing to do.
+===== 2026-12-04 01:03 UTC alpaca-submit run 47240223358 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-03
+QUEUE for 2026-12-04: 0 orders (equity est $9,921.59)

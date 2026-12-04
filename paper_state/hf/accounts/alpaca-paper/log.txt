@@ -481,3 +481,4 @@
 [2026-12-03 15:16:47 EST] 2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
 [2026-12-03 15:34:05 EST] 2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
 [2026-12-03 15:41:11 EST] 2026-12-03 16:00 SUBMIT close: 0 cls orders (equity est $9,921.59, live px for 98 names)
+[2026-12-03 20:03:50 EST] QUEUE for 2026-12-04: 0 orders (equity est $9,921.59)
