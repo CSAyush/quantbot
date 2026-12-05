@@ -6,39 +6,8 @@
   "cash": 9921.59,
   "positions": {},
   "inception": "2026-09-14T16:00:00-04:00",
-  "last_session": "2026-12-02T09:30:00-05:00",
-  "sessions_processed": 59,
-  "pending": {
-    "qb-20261204-0930-INTC-0913": {
-      "symbol": "INTC",
-      "side": "buy",
-      "qty": 1,
-      "est_price": 59.67,
-      "target_w": 0.005881447382183265,
-      "order_id": "4ca9b4ba-3c76-4387-8a88-177bb85d28c0",
-      "stamp": "2026-12-04T09:30:00-05:00",
-      "est_time": "2026-12-04T09:13:41.225101-05:00"
-    },
-    "qb-20261204-0930-MSFT-0913": {
-      "symbol": "MSFT",
-      "side": "buy",
-      "qty": 1,
-      "est_price": 458.03,
-      "target_w": 0.023496845660364828,
-      "order_id": "45ee35bd-f72d-47b0-b13b-f1f2c209d8bf",
-      "stamp": "2026-12-04T09:30:00-05:00",
-      "est_time": "2026-12-04T09:13:41.225101-05:00"
-    },
-    "qb-20261204-0930-ORCL-0913": {
-      "symbol": "ORCL",
-      "side": "buy",
-      "qty": 1,
-      "est_price": 102.37,
-      "target_w": 0.007731181238468369,
-      "order_id": "536b1d48-0a9f-42d1-adfa-ed5bad851263",
-      "stamp": "2026-12-04T09:30:00-05:00",
-      "est_time": "2026-12-04T09:13:41.225101-05:00"
-    }
-  },
+  "last_session": "2026-12-04T09:30:00-05:00",
+  "sessions_processed": 60,
+  "pending": {},
   "last_submit": "2026-12-04T09:30:00-05:00"
 }

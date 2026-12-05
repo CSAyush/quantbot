@@ -485,3 +485,8 @@
 [2026-12-03 22:32:07 EST] QUEUE for 2026-12-04: 0 orders (equity est $9,921.59)
 [2026-12-04 06:34:30 EST] QUEUE for 2026-12-04: 0 orders (equity est $9,921.59)
 [2026-12-04 09:13:51 EST] 2026-12-04 09:30 SUBMIT open: 3 opg orders (equity est $9,921.59, live px for 98 names)
+[2026-12-04 19:00:30 EST] [alpaca] INTC order qb-20261204-0930-INTC-0913 not filled (OrderStatus.EXPIRED)
+[2026-12-04 19:00:30 EST] [alpaca] MSFT order qb-20261204-0930-MSFT-0913 not filled (OrderStatus.EXPIRED)
+[2026-12-04 19:00:30 EST] [alpaca] ORCL order qb-20261204-0930-ORCL-0913 not filled (OrderStatus.EXPIRED)
+[2026-12-04 19:00:30 EST] 2026-12-04 09:30 RECONCILE: 0 fills | equity $9,921.59
+[2026-12-04 19:00:30 EST] QUEUE for 2026-12-07: 0 orders (equity est $9,921.59)
