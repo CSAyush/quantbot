@@ -1,11 +1,11 @@
 {
-  "cash": 844.3337957825557,
+  "cash": 843.461838290242,
   "starting_cash": 1000.0,
   "profile": "sharpe-alt",
   "inception": "2026-09-17T09:30:00-04:00",
   "positions": {
     "QQQ": 0.1696233279073985
   },
-  "last_session": "2026-12-04T16:00:00-05:00",
-  "sessions_processed": 111
+  "last_session": "2026-12-07T16:00:00-05:00",
+  "sessions_processed": 113
 }

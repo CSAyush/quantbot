@@ -1,11 +1,11 @@
 {
-  "cash": 855.7438069436064,
+  "cash": 854.8617935718803,
   "starting_cash": 1000,
   "profile": "sharpe2",
   "inception": "2026-09-01T16:00:00-04:00",
   "positions": {
     "QLD": 1.5534832357422348
   },
-  "last_session": "2026-12-04T16:00:00-05:00",
-  "sessions_processed": 132
+  "last_session": "2026-12-07T16:00:00-05:00",
+  "sessions_processed": 134
 }
