@@ -410016,3 +410016,6 @@ Last fills (537 total):
 [alpaca] QLD order qb-20261207-1600-QLD-1313 not filled (OrderStatus.EXPIRED)
 2026-12-07 16:00 RECONCILE: 0 fills | equity $9,921.59
 QUEUE for 2026-12-08: 0 orders (equity est $9,921.59)
+===== 2026-12-08 02:58 UTC alpaca-submit run 47974925851 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-07
+QUEUE for 2026-12-08: 0 orders (equity est $9,921.59)
