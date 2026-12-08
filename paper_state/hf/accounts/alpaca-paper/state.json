@@ -6,19 +6,8 @@
   "cash": 9921.59,
   "positions": {},
   "inception": "2026-09-14T16:00:00-04:00",
-  "last_session": "2026-12-04T09:30:00-05:00",
-  "sessions_processed": 60,
-  "pending": {
-    "qb-20261207-1600-QLD-1313": {
-      "symbol": "QLD",
-      "side": "buy",
-      "qty": 16,
-      "est_price": 69.82,
-      "target_w": 0.11573259682243547,
-      "order_id": "224f0df5-2349-430b-9ec2-6e24caa29c1a",
-      "stamp": "2026-12-07T16:00:00-05:00",
-      "est_time": "2026-12-07T13:13:08.092112-05:00"
-    }
-  },
+  "last_session": "2026-12-07T16:00:00-05:00",
+  "sessions_processed": 61,
+  "pending": {},
   "last_submit": "2026-12-07T16:00:00-05:00"
 }

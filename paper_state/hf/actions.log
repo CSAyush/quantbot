@@ -410011,3 +410011,8 @@ Last fills (537 total):
 [paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
 2026-12-07 16:00 SUBMIT close: 1 cls orders (equity est $9,921.59, live px for 98 names)
    QLD    buy    16 sh @~69.82  target 0.116
+===== 2026-12-08 02:42 UTC alpaca-submit run 47972871637 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-07
+[alpaca] QLD order qb-20261207-1600-QLD-1313 not filled (OrderStatus.EXPIRED)
+2026-12-07 16:00 RECONCILE: 0 fills | equity $9,921.59
+QUEUE for 2026-12-08: 0 orders (equity est $9,921.59)
