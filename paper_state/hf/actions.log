@@ -411131,3 +411131,10 @@ Last fills (559 total):
 2026-12-08T09:30:00-05:00      T  BUY  1.718175  21.87    37.58 0.0094    0.0376
 2026-12-08T09:30:00-05:00   UBER  BUY  0.603057  62.31    37.58 0.0188    0.0376
 2026-12-08T09:30:00-05:00     VZ  BUY  0.782681  48.01    37.58 0.0094    0.0376
+===== 2026-12-08 17:34 UTC alpaca-submit run 48119602003 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-07
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-08 16:00 SUBMIT close: 1 cls orders (equity est $9,921.59, live px for 98 names)
+   QLD    buy   140 sh @~70.67  target 1.000
