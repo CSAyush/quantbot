@@ -410871,3 +410871,56 @@ Last fills (551 total):
 2026-12-07T16:00:00-05:00     BA SELL -0.157668 164.99   -26.01 0.0065    0.0000
 2026-12-07T16:00:00-05:00     TT SELL -0.063864 405.71   -25.91 0.0130    0.0000
 2026-12-07T16:00:00-05:00    JCI SELL -0.187894 137.04   -25.75 0.0129    0.0000
+===== 2026-12-08 08:11 UTC run 48017084660 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-07 16:00 already processed (last: 2026-12-07T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-07 16:00 already processed (last: 2026-12-07T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-07 16:00 already processed (last: 2026-12-07T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-07 16:00 already processed (last: 2026-12-07T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     134
+Equity:       $963.73  (start $1,000.00)
+P&L:          $-36.27 (-3.63%)
+SPY B&H same period: -5.33%
+Costs paid:   $12.00
+Realized:     Sharpe -0.86 | MaxDD -13.88% | days 67 | avg |daily| 0.74%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.088% | daily sd 0.814% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 67 days: live -3.61% vs expected +5.87% +/- 13.32%  (z = -1.42) -> inside the 2-sigma band
+  live positive days 64% (expected 65%) | live daily sd 1.181% (expected 0.814%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~398 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD        1.5535 sh
+
+Last fills (551 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-07T09:30:00-05:00     BA  BUY  0.630009 166.53   104.92 0.0262    0.1086
+2026-12-07T16:00:00-05:00     BA SELL -0.630009 164.99  -103.95 0.0260    0.0000
+2026-12-07T16:00:00-05:00    CAT SELL -0.099744 563.69   -56.22 0.0141    0.0000
+2026-12-07T16:00:00-05:00   TSLA SELL -0.128493 368.12   -47.30 0.0118    0.0000
+2026-12-07T16:00:00-05:00   AVGO SELL -0.122944 310.22   -38.14 0.0095    0.0000
+2026-12-07T16:00:00-05:00   INTC SELL -0.543273  55.64   -30.23 0.0076    0.0000
+2026-12-07T16:00:00-05:00    AMD SELL -0.059601 428.69   -25.55 0.0064    0.0000
+2026-12-07T16:00:00-05:00   NVDA SELL -0.170693 130.87   -22.34 0.0056    0.0000
+2026-12-07T16:00:00-05:00    CAT SELL -0.046300 563.69   -26.10 0.0065    0.0000
+2026-12-07T16:00:00-05:00   TSLA SELL -0.070808 368.12   -26.07 0.0065    0.0000
+2026-12-07T16:00:00-05:00    ETN SELL -0.079312 328.21   -26.03 0.0130    0.0000
+2026-12-07T16:00:00-05:00     BA SELL -0.157668 164.99   -26.01 0.0065    0.0000
+2026-12-07T16:00:00-05:00     TT SELL -0.063864 405.71   -25.91 0.0130    0.0000
+2026-12-07T16:00:00-05:00    JCI SELL -0.187894 137.04   -25.75 0.0129    0.0000
