@@ -412090,3 +412090,56 @@ QUEUE for 2026-12-09: 0 orders (equity est $9,921.59)
 ===== 2026-12-09 11:16 UTC alpaca-submit run 48289403912 =====
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-08
 QUEUE for 2026-12-09: 0 orders (equity est $9,921.59)
+===== 2026-12-09 12:51 UTC run 48305658650 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-08 16:00 already processed (last: 2026-12-08T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-08 16:00 already processed (last: 2026-12-08T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-08 16:00 already processed (last: 2026-12-08T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-08 16:00 already processed (last: 2026-12-08T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     136
+Equity:       $967.57  (start $1,000.00)
+P&L:          $-32.43 (-3.24%)
+SPY B&H same period: -4.91%
+Costs paid:   $12.28
+Realized:     Sharpe -0.78 | MaxDD -13.88% | days 68 | avg |daily| 0.73%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.088% | daily sd 0.814% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 68 days: live -3.23% vs expected +5.96% +/- 13.42%  (z = -1.37) -> inside the 2-sigma band
+  live positive days 65% (expected 65%) | live daily sd 1.173% (expected 0.814%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~397 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD       13.5724 sh
+
+Last fills (567 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-08T16:00:00-05:00     PG SELL -0.184916 177.08   -32.74 0.0082       0.0
+2026-12-08T16:00:00-05:00     VZ SELL -0.636640  49.03   -31.21 0.0078       0.0
+2026-12-08T16:00:00-05:00      T SELL -1.280071  22.89   -29.30 0.0073       0.0
+2026-12-08T16:00:00-05:00    PEP SELL -0.168049 137.10   -23.04 0.0058       0.0
+2026-12-08T16:00:00-05:00    MDT SELL -0.224965  93.70   -21.08 0.0053       0.0
+2026-12-08T16:00:00-05:00    JNJ SELL -0.077688 267.84   -20.81 0.0052       0.0
+2026-12-08T16:00:00-05:00   TSLA SELL -0.017753 364.70    -6.47 0.0016       0.0
+2026-12-08T16:00:00-05:00    QLD  BUY 12.779637  71.29   911.06 0.1822       1.0
+2026-12-08T16:00:00-05:00     VZ SELL -0.782681  49.03   -38.37 0.0096    0.0000
+2026-12-08T16:00:00-05:00   MDLZ SELL -0.570032  67.01   -38.20 0.0191    0.0000
+2026-12-08T16:00:00-05:00   UBER SELL -0.603057  62.38   -37.62 0.0188    0.0000
+2026-12-08T16:00:00-05:00    DUK SELL -0.286210 130.67   -37.40 0.0187    0.0000
+2026-12-08T16:00:00-05:00   DASH SELL -0.214711 174.04   -37.37 0.0187    0.0000
+2026-12-08T16:00:00-05:00    AEP SELL -0.294903 126.19   -37.21 0.0186    0.0000
