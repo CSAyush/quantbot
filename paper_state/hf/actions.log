@@ -411302,3 +411302,8 @@ Last fills (567 total):
 2026-12-08T16:00:00-05:00    AEP SELL -0.294903 126.19   -37.21 0.0186    0.0000
 ===== 2026-12-08 23:51 UTC alpaca-submit run 48190526939 =====
 18:51 ET is well past the close window; nothing to do.
+===== 2026-12-09 00:04 UTC alpaca-submit run 48192491528 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-08
+[alpaca] QLD order qb-20261208-1600-QLD-1234 not filled (OrderStatus.EXPIRED)
+2026-12-08 16:00 RECONCILE: 0 fills | equity $9,921.59
+QUEUE for 2026-12-09: 0 orders (equity est $9,921.59)
