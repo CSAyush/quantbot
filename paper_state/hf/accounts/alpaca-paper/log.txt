@@ -529,3 +529,6 @@
 [2026-12-09 02:43:56 EST] QUEUE for 2026-12-09: 0 orders (equity est $9,921.59)
 [2026-12-09 06:16:14 EST] QUEUE for 2026-12-09: 0 orders (equity est $9,921.59)
 [2026-12-09 14:53:05 EST] 2026-12-09 16:00 SUBMIT close: 1 cls orders (equity est $9,921.59, live px for 98 names)
+[2026-12-09 22:50:50 EST] [alpaca] QLD order qb-20261209-1600-QLD-1452 not filled (OrderStatus.EXPIRED)
+[2026-12-09 22:50:50 EST] 2026-12-09 16:00 RECONCILE: 0 fills | equity $9,921.59
+[2026-12-09 22:50:50 EST] QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
