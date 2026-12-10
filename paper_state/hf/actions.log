@@ -413252,3 +413252,12 @@ Last fills (582 total):
 [data] 1 tickers returned no data; retrying in small batches (attempt 1)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-09
 QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
+===== 2026-12-10 14:27 UTC alpaca-submit run 48567763486 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-09
+[alpaca] live prices for 98/98 names
+2026-12-10 09:30 SUBMIT open: 5 opg orders (equity est $9,921.59, live px for 98 names)
+   AAPL   buy     1 sh @~348.55  target 0.032
+   ADBE   buy     1 sh @~196.99  target 0.014
+   JNJ    buy     1 sh @~264.60  target 0.027
+   NFLX   buy     3 sh @~59.32  target 0.019
+   WMT    buy     2 sh @~125.04  target 0.031
