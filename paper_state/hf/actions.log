@@ -413037,3 +413037,55 @@ QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
 [data] 1 tickers returned no data; retrying in small batches (attempt 1)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-09
 QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
+===== 2026-12-10 08:59 UTC run 48509717711 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-09 16:00 already processed (last: 2026-12-09T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-09 16:00 already processed (last: 2026-12-09T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-09 16:00 already processed (last: 2026-12-09T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-09 16:00 already processed (last: 2026-12-09T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     138
+Equity:       $954.96  (start $1,000.00)
+P&L:          $-45.04 (-4.50%)
+SPY B&H same period: -4.86%
+Costs paid:   $12.63
+Realized:     Sharpe -1.02 | MaxDD -13.88% | days 69 | avg |daily| 0.74%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.814% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 69 days: live -4.49% vs expected +6.03% +/- 13.52%  (z = -1.56) -> inside the 2-sigma band
+  live positive days 64% (expected 65%) | live daily sd 1.174% (expected 0.814%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Flat (100% cash).
+
+Last fills (582 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-09T09:30:00-05:00     VZ  BUY  1.666841  48.46    80.78 0.0202    0.0843
+2026-12-09T16:00:00-05:00     VZ SELL -1.666841  48.40   -80.68 0.0202    0.0000
+2026-12-09T16:00:00-05:00      T SELL -3.233534  22.33   -72.20 0.0181    0.0000
+2026-12-09T16:00:00-05:00   ABBV SELL -0.194840 291.54   -56.80 0.0142    0.0000
+2026-12-09T16:00:00-05:00   MSFT SELL -0.088632 457.89   -40.58 0.0101    0.0000
+2026-12-09T16:00:00-05:00   ADBE SELL -0.160208 208.10   -33.34 0.0083    0.0000
+2026-12-09T16:00:00-05:00    NOW SELL -0.348611  83.98   -29.28 0.0073    0.0000
+2026-12-09T16:00:00-05:00   PANW SELL -0.034424 455.87   -15.69 0.0039    0.0000
+2026-12-09T16:00:00-05:00    VTR SELL -0.308208  88.79   -27.37 0.0137    0.0000
+2026-12-09T16:00:00-05:00   CRWD SELL -0.110638 246.37   -27.26 0.0136    0.0000
+2026-12-09T16:00:00-05:00    NOW SELL -0.324357  83.98   -27.24 0.0068    0.0000
+2026-12-09T16:00:00-05:00      T SELL -1.208654  22.33   -26.99 0.0067    0.0000
+2026-12-09T16:00:00-05:00   MSFT SELL -0.058882 457.89   -26.96 0.0067    0.0000
+2026-12-09T16:00:00-05:00   GEHC SELL -0.334443  80.53   -26.93 0.0135    0.0000
