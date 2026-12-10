@@ -413403,3 +413403,19 @@ Last fills (589 total):
 2026-12-10T09:30:00-05:00    SRE  BUY  0.242141  80.60    19.52 0.0098    0.0195
 2026-12-10T09:30:00-05:00    TGT  BUY  0.117570 166.00    19.52 0.0098    0.0195
 2026-12-10T09:30:00-05:00    UPS  BUY  0.175667 111.10    19.52 0.0098    0.0195
+===== 2026-12-10 17:12 UTC alpaca-submit run 48601308847 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-09
+[paper] today's open set from the 09:30 1m bar for 96/98 names
+[alpaca] AAPL order qb-20261210-0930-AAPL-0927 not filled (OrderStatus.EXPIRED)
+[alpaca] ADBE order qb-20261210-0930-ADBE-0927 not filled (OrderStatus.EXPIRED)
+[alpaca] WMT order qb-20261210-0930-WMT-0927 not filled (OrderStatus.EXPIRED)
+2026-12-10 09:30 RECONCILE: 2 fills | equity $9,920.45 (broker $99,916.74) | avg slippage vs print +17.6 bp
+ticker side  shares  fill_price  official_print  slippage_bps
+   JNJ  BUY     1.0      265.61         264.305         49.38
+  NFLX  BUY     2.0       59.48          59.565        -14.27
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-10 16:00 SUBMIT close: 3 cls orders (equity est $9,917.20, live px for 98 names)
+   JNJ    sell    1 sh @~260.43  target 0.000
+   NFLX   sell    2 sh @~59.88  target 0.000
+   QLD    buy     9 sh @~69.21  target 0.061

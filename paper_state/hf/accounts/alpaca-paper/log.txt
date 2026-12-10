@@ -544,3 +544,8 @@
 [2026-12-10 03:59:38 EST] QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
 [2026-12-10 06:19:37 EST] QUEUE for 2026-12-10: 0 orders (equity est $9,921.59)
 [2026-12-10 09:27:54 EST] 2026-12-10 09:30 SUBMIT open: 5 opg orders (equity est $9,921.59, live px for 98 names)
+[2026-12-10 12:12:48 EST] [alpaca] AAPL order qb-20261210-0930-AAPL-0927 not filled (OrderStatus.EXPIRED)
+[2026-12-10 12:12:48 EST] [alpaca] ADBE order qb-20261210-0930-ADBE-0927 not filled (OrderStatus.EXPIRED)
+[2026-12-10 12:12:48 EST] [alpaca] WMT order qb-20261210-0930-WMT-0927 not filled (OrderStatus.EXPIRED)
+[2026-12-10 12:12:48 EST] 2026-12-10 09:30 RECONCILE: 2 fills | equity $9,920.45 (broker $99,916.74) | avg slippage vs print +17.6 bp
+[2026-12-10 12:12:49 EST] 2026-12-10 16:00 SUBMIT close: 3 cls orders (equity est $9,917.20, live px for 98 names)
