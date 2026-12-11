@@ -414466,3 +414466,148 @@ Last fills (597 total):
 [alpaca] orders for 2026-12-11 already queued; nothing to do
 ===== 2026-12-11 15:01 UTC alpaca-submit run 48808423107 =====
 10:01 ET is well past the open window; nothing to do.
+===== 2026-12-11 16:28 UTC run 48825006637 (schedule) =====
+$KVUE: possibly delisted; no price data found  (period=1d)
+$WBD: possibly delisted; no price data found  (period=1d)
+
+2 Failed downloads:
+['KVUE', 'WBD']: possibly delisted; no price data found  (period=1d)
+
+=== account 'live' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-10
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[warn] running 118 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-11 09:30 | equity $954.16 | cash $733.89 | long 23% short 0% | 7 fills
+ticker side   shares    price  dollars   cost  target_w
+ GOOGL  BUY 0.048620 267.1300    12.99 0.0032    0.0136
+  GOOG  BUY 0.052064 262.9675    13.69 0.0034    0.0143
+  NFLX  BUY 0.367037  59.2800    21.76 0.0054    0.0228
+     V  BUY 0.062835 425.8000    26.76 0.0067    0.0280
+   WFC  BUY 0.374166  76.0500    28.46 0.0071    0.0298
+   XOM  BUY 0.189020 154.5000    29.20 0.0073    0.0306
+   CVX  BUY 0.148366 201.3000    29.87 0.0075    0.0313
+ticker  shares  value  weight
+   CVX  0.1484  29.87  0.0313
+  GOOG  0.0521  13.69  0.0143
+ GOOGL  0.0486  12.99  0.0136
+  NFLX  0.3670  21.76  0.0228
+   QLD  0.8504  57.56  0.0603
+     V  0.0628  26.76  0.0280
+   WFC  0.3742  28.46  0.0298
+   XOM  0.1890  29.20  0.0306
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-10
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[warn] running 118 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-11 09:30 | equity $953.63 | cash $513.50 | long 46% short 0% | 7 fills
+ticker side   shares    price  dollars   cost  target_w
+ GOOGL  BUY 0.097186 267.1300    25.96 0.0065    0.0272
+  GOOG  BUY 0.104071 262.9675    27.37 0.0068    0.0287
+  NFLX  BUY 0.733667  59.2800    43.49 0.0109    0.0456
+     V  BUY 0.125600 425.8000    53.48 0.0134    0.0561
+   WFC  BUY 0.747917  76.0500    56.88 0.0142    0.0596
+   XOM  BUY 0.377830 154.5000    58.37 0.0146    0.0612
+   CVX  BUY 0.296567 201.3000    59.70 0.0149    0.0626
+ticker  shares  value  weight
+   CVX  0.2966  59.70  0.0626
+  GOOG  0.1041  27.37  0.0287
+ GOOGL  0.0972  25.96  0.0272
+  NFLX  0.7337  43.49  0.0456
+   QQQ  0.1813 114.88  0.1205
+     V  0.1256  53.48  0.0561
+   WFC  0.7479  56.88  0.0596
+   XOM  0.3778  58.37  0.0612
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-10
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[warn] running 118 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-11 09:30 | equity $958.28 | cash $563.95 | long 41% short 0% | 7 fills
+ticker side   shares    price  dollars   cost  target_w
+   CVX  BUY 0.279847 201.3000    56.33 0.0141    0.0588
+  GOOG  BUY 0.214221 262.9675    56.33 0.0141    0.0588
+ GOOGL  BUY 0.210883 267.1300    56.33 0.0141    0.0588
+  NFLX  BUY 0.950290  59.2800    56.33 0.0141    0.0588
+     V  BUY 0.132300 425.8000    56.33 0.0141    0.0588
+   WFC  BUY 0.740739  76.0500    56.33 0.0141    0.0588
+   XOM  BUY 0.364616 154.5000    56.33 0.0141    0.0588
+ticker  shares  value  weight
+   CVX  0.2798  56.33  0.0588
+  GOOG  0.2142  56.33  0.0588
+ GOOGL  0.2109  56.33  0.0588
+  NFLX  0.9503  56.33  0.0588
+     V  0.1323  56.33  0.0588
+   WFC  0.7407  56.33  0.0588
+   XOM  0.3646  56.33  0.0588
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-10
+[paper] today's open set from the 09:30 1m bar for 338/339 names
+[warn] running 119 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-11 09:30 | equity $999.36 | cash $580.22 | long 42% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+   COP  BUY 0.455272 129.040    58.75 0.0294    0.0588
+   CVX  BUY 0.291844 201.300    58.75 0.0147    0.0588
+   EOG  BUY 0.417424 140.740    58.75 0.0294    0.0588
+  FANG  BUY 0.338958 173.320    58.75 0.0294    0.0588
+   OXY  BUY 1.161607  50.575    58.75 0.0294    0.0588
+   PSX  BUY 0.246997 237.850    58.75 0.0294    0.0588
+   XOM  BUY 0.380248 154.500    58.75 0.0147    0.0588
+ticker  shares  value  weight
+   AMD  0.0089   3.63  0.0036
+   COP  0.4553  58.75  0.0588
+   CVX  0.2918  58.75  0.0588
+   EOG  0.4174  58.75  0.0588
+  FANG  0.3390  58.75  0.0588
+  HOOD  0.0632   4.28  0.0043
+   OXY  1.1616  58.75  0.0588
+   PSX  0.2470  58.75  0.0588
+   XOM  0.3802  58.75  0.0588
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     141
+Equity:       $954.16  (start $1,000.00)
+P&L:          $-45.84 (-4.58%)
+SPY B&H same period: -7.74%
+Costs paid:   $12.77
+Realized:     Sharpe -1.03 | MaxDD -13.88% | days 71 | avg |daily| 0.72%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.814% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 71 days: live -4.57% vs expected +6.20% +/- 13.71%  (z = -1.57) -> inside the 2-sigma band
+  live positive days 63% (expected 65%) | live daily sd 1.157% (expected 0.814%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~400 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  CVX        0.1484 sh
+  GOOG       0.0521 sh
+  GOOGL      0.0486 sh
+  NFLX       0.3670 sh
+  QLD        0.8504 sh
+  V          0.0628 sh
+  WFC        0.3742 sh
+  XOM        0.1890 sh
+
+Last fills (604 total):
+                  session ticker side   shares    price  dollars   cost  target_w
+2026-12-10T16:00:00-05:00    QLD  BUY 0.850409  67.4500    57.36 0.0115    0.0601
+2026-12-11T09:30:00-05:00  GOOGL  BUY 0.048620 267.1300    12.99 0.0032    0.0136
+2026-12-11T09:30:00-05:00   GOOG  BUY 0.052064 262.9675    13.69 0.0034    0.0143
+2026-12-11T09:30:00-05:00   NFLX  BUY 0.367037  59.2800    21.76 0.0054    0.0228
+2026-12-11T09:30:00-05:00      V  BUY 0.062835 425.8000    26.76 0.0067    0.0280
+2026-12-11T09:30:00-05:00    WFC  BUY 0.374166  76.0500    28.46 0.0071    0.0298
+2026-12-11T09:30:00-05:00    XOM  BUY 0.189020 154.5000    29.20 0.0073    0.0306
+2026-12-11T09:30:00-05:00    CVX  BUY 0.148366 201.3000    29.87 0.0075    0.0313
+2026-12-11T09:30:00-05:00    CVX  BUY  0.291844 201.300    58.75 0.0147    0.0588
+2026-12-11T09:30:00-05:00    EOG  BUY  0.417424 140.740    58.75 0.0294    0.0588
+2026-12-11T09:30:00-05:00   FANG  BUY  0.338958 173.320    58.75 0.0294    0.0588
+2026-12-11T09:30:00-05:00    OXY  BUY  1.161607  50.575    58.75 0.0294    0.0588
+2026-12-11T09:30:00-05:00    PSX  BUY  0.246997 237.850    58.75 0.0294    0.0588
+2026-12-11T09:30:00-05:00    XOM  BUY  0.380248 154.500    58.75 0.0147    0.0588
