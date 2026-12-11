@@ -414456,3 +414456,11 @@ Last fills (597 total):
 2026-12-10T16:00:00-05:00    HIG SELL -0.148325 130.13   -19.30 0.0097    0.0000
 2026-12-10T16:00:00-05:00    UPS SELL -0.175667 109.22   -19.19 0.0096    0.0000
 2026-12-10T16:00:00-05:00    SRE SELL -0.242141  78.88   -19.10 0.0096    0.0000
+===== 2026-12-11 12:04 UTC alpaca-submit run 48778820307 =====
+
+1 Failed download:
+['AXP']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-10
+[alpaca] session 2026-12-11 09:30:00-05:00 not over yet; reconcile later
+[alpaca] orders for 2026-12-11 already queued; nothing to do
