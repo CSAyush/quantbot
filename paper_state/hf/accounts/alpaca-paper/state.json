@@ -3,44 +3,23 @@
   "profile": "sharpe2",
   "notional": 10000.0,
   "starting_cash": 10000.0,
-  "cash": 9537.02,
+  "cash": 9794.11,
   "positions": {
-    "JNJ": 1.0,
     "NFLX": 2.0
   },
   "inception": "2026-09-14T16:00:00-04:00",
-  "last_session": "2026-12-10T09:30:00-05:00",
-  "sessions_processed": 64,
+  "last_session": "2026-12-10T16:00:00-05:00",
+  "sessions_processed": 65,
   "pending": {
-    "qb-20261210-1600-JNJ-1212": {
-      "symbol": "JNJ",
-      "side": "sell",
-      "qty": 1,
-      "est_price": 260.425,
-      "target_w": 0.0,
-      "order_id": "46e818b7-9f7c-415d-9167-e92221274c89",
-      "stamp": "2026-12-10T16:00:00-05:00",
-      "est_time": "2026-12-10T12:12:33.787748-05:00"
-    },
-    "qb-20261210-1600-NFLX-1212": {
+    "qb-20261211-0930-NFLX": {
       "symbol": "NFLX",
       "side": "sell",
       "qty": 2,
-      "est_price": 59.88,
+      "est_price": 59.9900016784668,
       "target_w": 0.0,
-      "order_id": "34ed8c7b-c22c-4eac-9c02-5343fda55a72",
-      "stamp": "2026-12-10T16:00:00-05:00",
-      "est_time": "2026-12-10T12:12:33.787748-05:00"
-    },
-    "qb-20261210-1600-QLD-1212": {
-      "symbol": "QLD",
-      "side": "buy",
-      "qty": 9,
-      "est_price": 69.21,
-      "target_w": 0.06135617977877358,
-      "order_id": "a33d6859-ed74-4233-88f0-fafa59006777",
-      "stamp": "2026-12-10T16:00:00-05:00",
-      "est_time": "2026-12-10T12:12:33.787748-05:00"
+      "order_id": "e1feff14-b01c-4067-b4db-27bbe93e20c9",
+      "stamp": "2026-12-11T09:30:00-05:00",
+      "queued_estimate": true
     }
   },
   "last_submit": "2026-12-10T16:00:00-05:00"

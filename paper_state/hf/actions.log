@@ -413657,3 +413657,12 @@ Last fills (597 total):
 2026-12-10T16:00:00-05:00    HIG SELL -0.148325 130.13   -19.30 0.0097    0.0000
 2026-12-10T16:00:00-05:00    UPS SELL -0.175667 109.22   -19.19 0.0096    0.0000
 2026-12-10T16:00:00-05:00    SRE SELL -0.242141  78.88   -19.10 0.0096    0.0000
+===== 2026-12-11 06:18 UTC alpaca-submit run 48727032760 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-10
+[alpaca] NFLX order qb-20261210-1600-NFLX-1212 not filled (OrderStatus.EXPIRED)
+[alpaca] QLD order qb-20261210-1600-QLD-1212 not filled (OrderStatus.EXPIRED)
+2026-12-10 16:00 RECONCILE: 1 fills | equity $9,914.09 (broker $99,913.21) | avg slippage vs print +3.9 bp
+ticker side  shares  fill_price  official_print  slippage_bps
+   JNJ SELL    -1.0      257.09          257.19          3.89
+QUEUE for 2026-12-11: 1 orders (equity est $9,914.09)
+   NFLX   SELL    2 sh  MOO 2026-12-11
