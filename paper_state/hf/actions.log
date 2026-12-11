@@ -414118,3 +414118,56 @@ Last fills (597 total):
 2026-12-10T16:00:00-05:00    HIG SELL -0.148325 130.13   -19.30 0.0097    0.0000
 2026-12-10T16:00:00-05:00    UPS SELL -0.175667 109.22   -19.19 0.0096    0.0000
 2026-12-10T16:00:00-05:00    SRE SELL -0.242141  78.88   -19.10 0.0096    0.0000
+===== 2026-12-11 09:43 UTC run 48756506096 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-10 16:00 already processed (last: 2026-12-10T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-10 16:00 already processed (last: 2026-12-10T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-10 16:00 already processed (last: 2026-12-10T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-10 16:00 already processed (last: 2026-12-10T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     140
+Equity:       $953.93  (start $1,000.00)
+P&L:          $-46.07 (-4.61%)
+SPY B&H same period: -7.66%
+Costs paid:   $12.73
+Realized:     Sharpe -1.04 | MaxDD -13.88% | days 70 | avg |daily| 0.73%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.814% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 70 days: live -4.59% vs expected +6.11% +/- 13.61%  (z = -1.57) -> inside the 2-sigma band
+  live positive days 63% (expected 65%) | live daily sd 1.166% (expected 0.814%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD        0.8504 sh
+
+Last fills (597 total):
+                  session ticker side    shares   price  dollars   cost  target_w
+2026-12-10T16:00:00-05:00   COST SELL -0.030279 1066.22   -32.28 0.0081    0.0000
+2026-12-10T16:00:00-05:00    WMT SELL -0.240226  124.63   -29.94 0.0075    0.0000
+2026-12-10T16:00:00-05:00    LIN SELL -0.057239  508.03   -29.08 0.0073    0.0000
+2026-12-10T16:00:00-05:00    PEP SELL -0.201515  134.17   -27.04 0.0068    0.0000
+2026-12-10T16:00:00-05:00    LOW SELL -0.100588  228.42   -22.98 0.0057    0.0000
+2026-12-10T16:00:00-05:00   ADBE SELL -0.068051  204.08   -13.89 0.0035    0.0000
+2026-12-10T16:00:00-05:00    CAT SELL -0.020124  529.86   -10.66 0.0027    0.0000
+2026-12-10T16:00:00-05:00    QLD  BUY  0.850409   67.45    57.36 0.0115    0.0601
+2026-12-10T16:00:00-05:00    TGT SELL -0.117570 165.00   -19.40 0.0097    0.0000
+2026-12-10T16:00:00-05:00    SPG SELL -0.085472 226.16   -19.33 0.0097    0.0000
+2026-12-10T16:00:00-05:00    PEG SELL -0.262284  73.69   -19.33 0.0097    0.0000
+2026-12-10T16:00:00-05:00    HIG SELL -0.148325 130.13   -19.30 0.0097    0.0000
+2026-12-10T16:00:00-05:00    UPS SELL -0.175667 109.22   -19.19 0.0096    0.0000
+2026-12-10T16:00:00-05:00    SRE SELL -0.242141  78.88   -19.10 0.0096    0.0000
