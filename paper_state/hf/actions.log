@@ -415645,3 +415645,5 @@ Last fills (612 total):
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-11
 [alpaca] session 2026-12-14 09:30:00-05:00 not over yet; reconcile later
 [alpaca] orders for 2026-12-14 already queued; nothing to do
+===== 2026-12-12 14:45 UTC alpaca-submit run 48987194137 =====
+2026-12-12 is not a trading day; nothing to submit.
