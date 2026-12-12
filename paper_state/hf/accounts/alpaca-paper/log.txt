@@ -556,3 +556,6 @@
 [2026-12-11 13:36:31 EST] [alpaca] NFLX order qb-20261211-0930-NFLX not filled (OrderStatus.EXPIRED)
 [2026-12-11 13:36:31 EST] 2026-12-11 09:30 RECONCILE: 0 fills | equity $9,912.67
 [2026-12-11 13:36:33 EST] 2026-12-11 16:00 SUBMIT close: 1 cls orders (equity est $9,918.85, live px for 98 names)
+[2026-12-12 01:16:27 EST] [alpaca] NFLX order qb-20261211-1600-NFLX-1336 not filled (OrderStatus.EXPIRED)
+[2026-12-12 01:16:27 EST] 2026-12-11 16:00 RECONCILE: 0 fills | equity $9,917.89
+[2026-12-12 01:16:27 EST] QUEUE for 2026-12-14: 1 orders (equity est $9,917.89)
