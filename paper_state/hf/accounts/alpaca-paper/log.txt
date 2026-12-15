@@ -562,3 +562,4 @@
 [2026-12-14 19:15:20 EST] [alpaca] NFLX order qb-20261214-0930-NFLX not filled (OrderStatus.EXPIRED)
 [2026-12-14 19:15:20 EST] 2026-12-14 09:30 RECONCILE: 0 fills | equity $9,918.55
 [2026-12-14 19:15:20 EST] QUEUE for 2026-12-15: 1 orders (equity est $9,912.93)
+[2026-12-15 09:42:46 EST] ERROR: 09:42 ET is past the open submission deadline 09:28:00; not submitting
