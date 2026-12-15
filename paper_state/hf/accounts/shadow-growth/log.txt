@@ -128,3 +128,6 @@
 [2026-12-10 20:36:51 EST] 2026-12-10 16:00 | equity $958.30 | cash $958.30 | long 0% short 0% | 7 fills
 [2026-12-11 11:28:36 EST] 2026-12-11 09:30 | equity $958.28 | cash $563.95 | long 41% short 0% | 7 fills
 [2026-12-11 20:34:25 EST] 2026-12-11 16:00 | equity $959.99 | cash $959.99 | long 0% short 0% | 7 fills
+[2026-12-15 06:00:15 EST] CATCH-UP: session 2026-12-14 09:30 was never processed; processing it at its own print before 2026-12-14 16:00
+[2026-12-15 06:00:15 EST] 2026-12-14 09:30 | equity $960.23 | cash $708.17 | long 26% short 0% | 7 fills
+[2026-12-15 06:00:16 EST] 2026-12-14 16:00 | equity $959.17 | cash $959.17 | long 0% short 0% | 7 fills

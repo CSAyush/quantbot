@@ -415871,3 +415871,180 @@ QUEUE for 2026-12-15: 1 orders (equity est $9,912.93)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-14
 [alpaca] session 2026-12-15 09:30:00-05:00 not over yet; reconcile later
 [alpaca] orders for 2026-12-15 already queued; nothing to do
+===== 2026-12-15 10:59 UTC run 49524246877 (schedule) =====
+
+=== account 'live' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-14
+CATCH-UP: session 2026-12-14 09:30 was never processed; processing it at its own print before 2026-12-14 16:00
+2026-12-14 09:30 | equity $955.99 | cash $793.82 | long 17% short 0% | 7 fills
+ticker side   shares  price  dollars   cost  target_w
+  PANW  BUY 0.020093 427.59     8.59 0.0021    0.0090
+    GE  BUY 0.060936 340.00    20.72 0.0052    0.0217
+   BMY  BUY 0.380206  55.44    21.08 0.0053    0.0220
+    BA  BUY 0.143813 153.81    22.12 0.0055    0.0231
+  GILD  BUY 0.170748 163.81    27.97 0.0070    0.0293
+   JNJ  BUY 0.112812 256.06    28.89 0.0072    0.0302
+   PFE  BUY 1.184597  27.69    32.80 0.0082    0.0343
+ticker  shares  value  weight
+    BA  0.1438  22.12  0.0231
+   BMY  0.3802  21.08  0.0220
+    GE  0.0609  20.72  0.0217
+  GILD  0.1707  27.97  0.0293
+   JNJ  0.1128  28.89  0.0302
+  PANW  0.0201   8.59  0.0090
+   PFE  1.1846  32.80  0.0343
+[warn] running 840 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-14 16:00 | equity $955.32 | cash $898.48 | long 6% short 0% | 8 fills
+ticker side    shares  price  dollars   cost  target_w
+   PFE SELL -1.184597  27.96   -33.12 0.0083    0.0000
+   JNJ SELL -0.112812 259.54   -29.28 0.0073    0.0000
+  GILD SELL -0.170748 159.62   -27.25 0.0068    0.0000
+    BA SELL -0.143813 151.17   -21.74 0.0054    0.0000
+   BMY SELL -0.380206  54.87   -20.86 0.0052    0.0000
+    GE SELL -0.060936 338.40   -20.62 0.0052    0.0000
+  PANW SELL -0.020093 430.13    -8.64 0.0022    0.0000
+   QLD  BUY  0.845156  67.25    56.84 0.0114    0.0595
+ticker  shares  value  weight
+   QLD  0.8452  56.84  0.0595
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-14
+CATCH-UP: session 2026-12-14 09:30 was never processed; processing it at its own print before 2026-12-14 16:00
+2026-12-14 09:30 | equity $955.74 | cash $631.49 | long 34% short 0% | 7 fills
+ticker side   shares  price  dollars   cost  target_w
+  PANW  BUY 0.040175 427.59    17.18 0.0043    0.0180
+    GE  BUY 0.121841 340.00    41.43 0.0104    0.0433
+   BMY  BUY 0.760216  55.44    42.15 0.0105    0.0441
+    BA  BUY 0.287551 153.81    44.23 0.0111    0.0463
+  GILD  BUY 0.341408 163.81    55.93 0.0140    0.0585
+   JNJ  BUY 0.225566 256.06    57.76 0.0144    0.0604
+   PFE  BUY 2.368585  27.69    65.59 0.0164    0.0686
+ticker  shares  value  weight
+    BA  0.2876  44.23  0.0463
+   BMY  0.7602  42.15  0.0441
+    GE  0.1218  41.43  0.0433
+  GILD  0.3414  55.93  0.0585
+   JNJ  0.2256  57.76  0.0604
+  PANW  0.0402  17.18  0.0180
+   PFE  2.3686  65.59  0.0686
+[warn] running 840 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-14 16:00 | equity $954.38 | cash $840.82 | long 12% short 0% | 8 fills
+ticker side    shares  price  dollars   cost  target_w
+   PFE SELL -2.368585  27.96   -66.23 0.0166     0.000
+   JNJ SELL -0.225566 259.54   -58.54 0.0146     0.000
+  GILD SELL -0.341408 159.62   -54.50 0.0136     0.000
+    BA SELL -0.287551 151.17   -43.47 0.0109     0.000
+   BMY SELL -0.760216  54.87   -41.71 0.0104     0.000
+    GE SELL -0.121841 338.40   -41.23 0.0103     0.000
+  PANW SELL -0.040175 430.13   -17.28 0.0043     0.000
+   QQQ  BUY  0.179744 631.80   113.56 0.0114     0.119
+ticker  shares  value  weight
+   QQQ  0.1797 113.56   0.119
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-14
+CATCH-UP: session 2026-12-14 09:30 was never processed; processing it at its own print before 2026-12-14 16:00
+2026-12-14 09:30 | equity $960.23 | cash $708.17 | long 26% short 0% | 7 fills
+ticker side   shares  price  dollars  cost  target_w
+    BA  BUY 0.234111 153.81    36.01 0.009    0.0375
+   BMY  BUY 0.649507  55.44    36.01 0.009    0.0375
+    GE  BUY 0.105908 340.00    36.01 0.009    0.0375
+  GILD  BUY 0.219820 163.81    36.01 0.009    0.0375
+   JNJ  BUY 0.140626 256.06    36.01 0.009    0.0375
+  PANW  BUY 0.084213 427.59    36.01 0.009    0.0375
+   PFE  BUY 1.300421  27.69    36.01 0.009    0.0375
+ticker  shares  value  weight
+    BA  0.2341  36.01  0.0375
+   BMY  0.6495  36.01  0.0375
+    GE  0.1059  36.01  0.0375
+  GILD  0.2198  36.01  0.0375
+   JNJ  0.1406  36.01  0.0375
+  PANW  0.0842  36.01  0.0375
+   PFE  1.3004  36.01  0.0375
+[warn] running 840 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-14 16:00 | equity $959.17 | cash $959.17 | long 0% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+   JNJ SELL -0.140626 259.54   -36.50 0.0091       0.0
+   PFE SELL -1.300421  27.96   -36.36 0.0091       0.0
+  PANW SELL -0.084213 430.13   -36.22 0.0091       0.0
+    GE SELL -0.105908 338.40   -35.84 0.0090       0.0
+   BMY SELL -0.649507  54.87   -35.64 0.0089       0.0
+    BA SELL -0.234111 151.17   -35.39 0.0088       0.0
+  GILD SELL -0.219820 159.62   -35.09 0.0088       0.0
+Flat (100% cash).
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-14
+CATCH-UP: session 2026-12-14 09:30 was never processed; processing it at its own print before 2026-12-14 16:00
+2026-12-14 09:30 | equity $995.29 | cash $726.07 | long 27% short 0% | 7 fills
+ticker side   shares  price  dollars   cost  target_w
+   AFL  BUY 0.327915 113.82    37.32 0.0187    0.0375
+    BA  BUY 0.242659 153.81    37.32 0.0093    0.0375
+   BMY  BUY 0.673220  55.44    37.32 0.0093    0.0375
+   CMG  BUY 0.961198  38.83    37.32 0.0187    0.0375
+    GE  BUY 0.109775 340.00    37.32 0.0093    0.0375
+  GILD  BUY 0.227845 163.81    37.32 0.0093    0.0375
+   WTW  BUY 0.108184 345.00    37.32 0.0187    0.0375
+ticker  shares  value  weight
+   AFL  0.3279  37.32  0.0375
+   AMD  0.0089   3.72  0.0037
+    BA  0.2427  37.32  0.0375
+   BMY  0.6732  37.32  0.0375
+   CMG  0.9612  37.32  0.0375
+    GE  0.1098  37.32  0.0375
+  GILD  0.2278  37.32  0.0375
+  HOOD  0.0632   4.24  0.0043
+   WTW  0.1082  37.32  0.0375
+[warn] running 840 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-14 16:00 | equity $990.76 | cash $982.90 | long 1% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+    GE SELL -0.109775 338.40   -37.15 0.0093       0.0
+   BMY SELL -0.673220  54.87   -36.94 0.0092       0.0
+   AFL SELL -0.327915 112.19   -36.79 0.0184       0.0
+   WTW SELL -0.108184 339.57   -36.74 0.0184       0.0
+    BA SELL -0.242659 151.17   -36.68 0.0092       0.0
+  GILD SELL -0.227845 159.62   -36.37 0.0091       0.0
+   CMG SELL -0.961198  37.69   -36.23 0.0181       0.0
+ticker  shares  value  weight
+   AMD  0.0089   3.63  0.0037
+  HOOD  0.0632   4.23  0.0043
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     144
+Equity:       $955.32  (start $1,000.00)
+P&L:          $-44.68 (-4.47%)
+SPY B&H same period: -8.45%
+Costs paid:   $12.91
+Realized:     Sharpe -1.00 | MaxDD -13.88% | days 72 | avg |daily| 0.71%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 72 days: live -4.46% vs expected +6.28% +/- 13.80%  (z = -1.56) -> inside the 2-sigma band
+  live positive days 62% (expected 65%) | live daily sd 1.149% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD        0.8452 sh
+
+Last fills (627 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-14T16:00:00-05:00    PFE SELL -1.184597  27.96   -33.12 0.0083    0.0000
+2026-12-14T16:00:00-05:00    JNJ SELL -0.112812 259.54   -29.28 0.0073    0.0000
+2026-12-14T16:00:00-05:00   GILD SELL -0.170748 159.62   -27.25 0.0068    0.0000
+2026-12-14T16:00:00-05:00     BA SELL -0.143813 151.17   -21.74 0.0054    0.0000
+2026-12-14T16:00:00-05:00    BMY SELL -0.380206  54.87   -20.86 0.0052    0.0000
+2026-12-14T16:00:00-05:00     GE SELL -0.060936 338.40   -20.62 0.0052    0.0000
+2026-12-14T16:00:00-05:00   PANW SELL -0.020093 430.13    -8.64 0.0022    0.0000
+2026-12-14T16:00:00-05:00    QLD  BUY  0.845156  67.25    56.84 0.0114    0.0595
+2026-12-14T16:00:00-05:00    BMY SELL -0.673220  54.87   -36.94 0.0092    0.0000
+2026-12-14T16:00:00-05:00    AFL SELL -0.327915 112.19   -36.79 0.0184    0.0000
+2026-12-14T16:00:00-05:00    WTW SELL -0.108184 339.57   -36.74 0.0184    0.0000
+2026-12-14T16:00:00-05:00     BA SELL -0.242659 151.17   -36.68 0.0092    0.0000
+2026-12-14T16:00:00-05:00   GILD SELL -0.227845 159.62   -36.37 0.0091    0.0000
+2026-12-14T16:00:00-05:00    CMG SELL -0.961198  37.69   -36.23 0.0181    0.0000
