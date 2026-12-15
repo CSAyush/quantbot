@@ -416105,3 +416105,11 @@ Last fills (627 total):
 2026-12-14T16:00:00-05:00     BA SELL -0.242659 151.17   -36.68 0.0092    0.0000
 2026-12-14T16:00:00-05:00   GILD SELL -0.227845 159.62   -36.37 0.0091    0.0000
 2026-12-14T16:00:00-05:00    CMG SELL -0.961198  37.69   -36.23 0.0181    0.0000
+===== 2026-12-15 11:23 UTC alpaca-submit run 49528360322 =====
+
+1 Failed download:
+['CMCSA']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-14
+[alpaca] session 2026-12-15 09:30:00-05:00 not over yet; reconcile later
+[alpaca] orders for 2026-12-15 already queued; nothing to do
