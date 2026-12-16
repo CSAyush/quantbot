@@ -417255,3 +417255,56 @@ Last fills (641 total):
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-15
 [alpaca] session 2026-12-16 09:30:00-05:00 not over yet; reconcile later
 [alpaca] orders for 2026-12-16 already queued; nothing to do
+===== 2026-12-16 06:58 UTC run 49739278582 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-15 16:00 already processed (last: 2026-12-15T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-15 16:00 already processed (last: 2026-12-15T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-15 16:00 already processed (last: 2026-12-15T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-15 16:00 already processed (last: 2026-12-15T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     146
+Equity:       $952.56  (start $1,000.00)
+P&L:          $-47.44 (-4.74%)
+SPY B&H same period: -9.61%
+Costs paid:   $12.99
+Realized:     Sharpe -1.05 | MaxDD -13.88% | days 73 | avg |daily| 0.71%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 73 days: live -4.73% vs expected +6.37% +/- 13.90%  (z = -1.60) -> inside the 2-sigma band
+  live positive days 62% (expected 65%) | live daily sd 1.142% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD        0.8452 sh
+
+Last fills (641 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-15T09:30:00-05:00     VZ  BUY  0.619535  47.95    29.71 0.0074    0.0311
+2026-12-15T16:00:00-05:00     VZ SELL -0.619535  47.80   -29.61 0.0074    0.0000
+2026-12-15T16:00:00-05:00    BAC SELL -0.550126  44.21   -24.32 0.0061    0.0000
+2026-12-15T16:00:00-05:00    PFE SELL -0.862565  26.59   -22.94 0.0057    0.0000
+2026-12-15T16:00:00-05:00    WFC SELL -0.307331  73.23   -22.51 0.0056    0.0000
+2026-12-15T16:00:00-05:00    JPM SELL -0.072667 290.41   -21.10 0.0053    0.0000
+2026-12-15T16:00:00-05:00    XOM SELL -0.128588 146.63   -18.85 0.0047    0.0000
+2026-12-15T16:00:00-05:00    CVX SELL -0.097276 191.42   -18.62 0.0047    0.0000
+2026-12-15T16:00:00-05:00     VZ SELL -0.975514  47.800   -46.63 0.0117    0.0000
+2026-12-15T16:00:00-05:00    EXR SELL -0.304947 152.630   -46.54 0.0233    0.0000
+2026-12-15T16:00:00-05:00    PEG SELL -0.648899  71.510   -46.40 0.0232    0.0000
+2026-12-15T16:00:00-05:00    OXY SELL -0.967643  47.850   -46.30 0.0232    0.0000
+2026-12-15T16:00:00-05:00    XOM SELL -0.315021 146.630   -46.19 0.0115    0.0000
+2026-12-15T16:00:00-05:00    EQT SELL -0.976420  46.390   -45.30 0.0226    0.0000
