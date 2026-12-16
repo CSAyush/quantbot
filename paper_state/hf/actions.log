@@ -417308,3 +417308,7 @@ Last fills (641 total):
 2026-12-15T16:00:00-05:00    OXY SELL -0.967643  47.850   -46.30 0.0232    0.0000
 2026-12-15T16:00:00-05:00    XOM SELL -0.315021 146.630   -46.19 0.0115    0.0000
 2026-12-15T16:00:00-05:00    EQT SELL -0.976420  46.390   -45.30 0.0226    0.0000
+===== 2026-12-16 06:58 UTC alpaca-submit run 49739283841 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-15
+[alpaca] session 2026-12-16 09:30:00-05:00 not over yet; reconcile later
+[alpaca] orders for 2026-12-16 already queued; nothing to do
