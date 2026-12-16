@@ -416920,3 +416920,104 @@ Last fills (634 total):
 2026-12-15T09:30:00-05:00    XOM  BUY  0.315021 148.4850    46.78 0.0117    0.0472
 ===== 2026-12-15 22:02 UTC alpaca-submit run 49658262843 =====
 17:02 ET is well past the close window; nothing to do.
+===== 2026-12-16 00:26 UTC run 49683185503 (schedule) =====
+
+=== account 'live' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-15
+[warn] running 207 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-15 16:00 | equity $952.56 | cash $896.72 | long 6% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+    VZ SELL -0.619535  47.80   -29.61 0.0074       0.0
+   BAC SELL -0.550126  44.21   -24.32 0.0061       0.0
+   PFE SELL -0.862565  26.59   -22.94 0.0057       0.0
+   WFC SELL -0.307331  73.23   -22.51 0.0056       0.0
+   JPM SELL -0.072667 290.41   -21.10 0.0053       0.0
+   XOM SELL -0.128588 146.63   -18.85 0.0047       0.0
+   CVX SELL -0.097276 191.42   -18.62 0.0047       0.0
+ticker  shares  value  weight
+   QLD  0.8452  55.84  0.0586
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-15
+[warn] running 207 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-15 16:00 | equity $949.80 | cash $837.19 | long 12% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+    VZ SELL -1.237817  47.80   -59.17 0.0148       0.0
+   BAC SELL -1.099139  44.21   -48.59 0.0121       0.0
+   PFE SELL -1.723385  26.59   -45.82 0.0115       0.0
+   WFC SELL -0.614040  73.23   -44.97 0.0112       0.0
+   JPM SELL -0.145187 290.41   -42.16 0.0105       0.0
+   XOM SELL -0.256915 146.63   -37.67 0.0094       0.0
+   CVX SELL -0.194355 191.42   -37.20 0.0093       0.0
+ticker  shares  value  weight
+   QQQ  0.1797 112.61  0.1186
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-15
+[warn] running 207 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-15 16:00 | equity $955.47 | cash $955.47 | long 0% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+   BAC SELL -1.026206  44.21   -45.37 0.0113       0.0
+    VZ SELL -0.944452  47.80   -45.14 0.0113       0.0
+   WFC SELL -0.615598  73.23   -45.08 0.0113       0.0
+   JPM SELL -0.154937 290.41   -45.00 0.0112       0.0
+   XOM SELL -0.304990 146.63   -44.72 0.0112       0.0
+   CVX SELL -0.233015 191.42   -44.60 0.0112       0.0
+   PFE SELL -1.634005  26.59   -43.45 0.0109       0.0
+Flat (100% cash).
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-15
+[warn] running 207 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+2026-12-15 16:00 | equity $987.16 | cash $979.42 | long 1% short 0% | 7 fills
+ticker side    shares  price  dollars   cost  target_w
+   PSX SELL -0.203373 229.95   -46.77 0.0234       0.0
+    VZ SELL -0.975514  47.80   -46.63 0.0117       0.0
+   EXR SELL -0.304947 152.63   -46.54 0.0233       0.0
+   PEG SELL -0.648899  71.51   -46.40 0.0232       0.0
+   OXY SELL -0.967643  47.85   -46.30 0.0232       0.0
+   XOM SELL -0.315021 146.63   -46.19 0.0115       0.0
+   EQT SELL -0.976420  46.39   -45.30 0.0226       0.0
+ticker  shares  value  weight
+   AMD  0.0089   3.70  0.0037
+  HOOD  0.0632   4.04  0.0041
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     146
+Equity:       $952.56  (start $1,000.00)
+P&L:          $-47.44 (-4.74%)
+SPY B&H same period: -9.61%
+Costs paid:   $12.99
+Realized:     Sharpe -1.05 | MaxDD -13.88% | days 73 | avg |daily| 0.71%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 73 days: live -4.73% vs expected +6.37% +/- 13.90%  (z = -1.60) -> inside the 2-sigma band
+  live positive days 62% (expected 65%) | live daily sd 1.142% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~402 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  QLD        0.8452 sh
+
+Last fills (641 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-15T09:30:00-05:00     VZ  BUY  0.619535  47.95    29.71 0.0074    0.0311
+2026-12-15T16:00:00-05:00     VZ SELL -0.619535  47.80   -29.61 0.0074    0.0000
+2026-12-15T16:00:00-05:00    BAC SELL -0.550126  44.21   -24.32 0.0061    0.0000
+2026-12-15T16:00:00-05:00    PFE SELL -0.862565  26.59   -22.94 0.0057    0.0000
+2026-12-15T16:00:00-05:00    WFC SELL -0.307331  73.23   -22.51 0.0056    0.0000
+2026-12-15T16:00:00-05:00    JPM SELL -0.072667 290.41   -21.10 0.0053    0.0000
+2026-12-15T16:00:00-05:00    XOM SELL -0.128588 146.63   -18.85 0.0047    0.0000
+2026-12-15T16:00:00-05:00    CVX SELL -0.097276 191.42   -18.62 0.0047    0.0000
+2026-12-15T16:00:00-05:00     VZ SELL -0.975514  47.800   -46.63 0.0117    0.0000
+2026-12-15T16:00:00-05:00    EXR SELL -0.304947 152.630   -46.54 0.0233    0.0000
+2026-12-15T16:00:00-05:00    PEG SELL -0.648899  71.510   -46.40 0.0232    0.0000
+2026-12-15T16:00:00-05:00    OXY SELL -0.967643  47.850   -46.30 0.0232    0.0000
+2026-12-15T16:00:00-05:00    XOM SELL -0.315021 146.630   -46.19 0.0115    0.0000
+2026-12-15T16:00:00-05:00    EQT SELL -0.976420  46.390   -45.30 0.0226    0.0000
