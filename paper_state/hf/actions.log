@@ -419746,3 +419746,97 @@ Last fills (663 total):
 2026-12-17T09:30:00-05:00    MCD  BUY  0.147970 275.5634    40.78 0.0102    0.0412
 2026-12-17T09:30:00-05:00   MDLZ  BUY  0.660860  61.7000    40.78 0.0204    0.0412
 2026-12-17T09:30:00-05:00     PG  BUY  0.239073 170.5550    40.78 0.0102    0.0412
+===== 2026-12-17 21:10 UTC run 50158245192 (schedule) =====
+
+=== account 'live' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+2026-12-17 16:00 | equity $957.14 | cash $957.14 | long 0% short 0% | 7 fills
+ticker side    shares   price  dollars   cost  target_w
+    PG SELL -0.190597 171.905   -32.76 0.0082       0.0
+    KO SELL -0.288118  92.810   -26.74 0.0067       0.0
+   MCD SELL -0.082884 279.695   -23.18 0.0058       0.0
+   WMT SELL -0.189177 120.120   -22.72 0.0057       0.0
+    HD SELL -0.060347 330.115   -19.92 0.0050       0.0
+   ABT SELL -0.153570 103.700   -15.93 0.0040       0.0
+   LOW SELL -0.072362 215.620   -15.60 0.0039       0.0
+Flat (100% cash).
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+2026-12-17 16:00 | equity $956.62 | cash $956.62 | long 0% short 0% | 7 fills
+ticker side    shares   price  dollars   cost  target_w
+    PG SELL -0.380309 171.905   -65.38 0.0163       0.0
+    KO SELL -0.574899  92.810   -53.36 0.0133       0.0
+   MCD SELL -0.165384 279.695   -46.26 0.0116       0.0
+   WMT SELL -0.377477 120.120   -45.34 0.0113       0.0
+    HD SELL -0.120414 330.115   -39.75 0.0099       0.0
+   ABT SELL -0.306427 103.700   -31.78 0.0079       0.0
+   LOW SELL -0.144388 215.620   -31.13 0.0078       0.0
+Flat (100% cash).
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+2026-12-17 16:00 | equity $959.15 | cash $959.15 | long 0% short 0% | 7 fills
+ticker side    shares   price  dollars   cost  target_w
+    HD SELL -0.121270 330.115   -40.03 0.0100       0.0
+   WMT SELL -0.333138 120.120   -40.02 0.0100       0.0
+   MCD SELL -0.142995 279.695   -40.00 0.0100       0.0
+   LOW SELL -0.185005 215.620   -39.89 0.0100       0.0
+    KO SELL -0.428493  92.810   -39.77 0.0099       0.0
+    PG SELL -0.231035 171.905   -39.72 0.0099       0.0
+   ABT SELL -0.381159 103.700   -39.53 0.0099       0.0
+Flat (100% cash).
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-17
+2026-12-17 16:00 | equity $993.72 | cash $984.63 | long 1% short 0% | 7 fills
+ticker side    shares   price  dollars   cost  target_w
+   DHI SELL -0.315425 132.320   -41.74 0.0209       0.0
+   MCD SELL -0.147970 279.695   -41.39 0.0103       0.0
+  MDLZ SELL -0.660860  62.620   -41.38 0.0207       0.0
+   KMB SELL -0.403633 102.290   -41.29 0.0206       0.0
+   EXR SELL -0.265618 155.230   -41.23 0.0206       0.0
+    KO SELL -0.443400  92.810   -41.15 0.0103       0.0
+    PG SELL -0.239073 171.905   -41.10 0.0103       0.0
+ticker  shares  value  weight
+   AMD  0.0089   4.51  0.0045
+  HOOD  0.0632   4.58  0.0046
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     150
+Equity:       $957.14  (start $1,000.00)
+P&L:          $-42.86 (-4.29%)
+SPY B&H same period: -5.61%
+Costs paid:   $13.16
+Realized:     Sharpe -0.95 | MaxDD -13.88% | days 75 | avg |daily| 0.70%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 75 days: live -4.27% vs expected +6.55% +/- 14.08%  (z = -1.54) -> inside the 2-sigma band
+  live positive days 63% (expected 65%) | live daily sd 1.127% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Flat (100% cash).
+
+Last fills (670 total):
+                  session ticker side    shares   price  dollars   cost  target_w
+2026-12-17T09:30:00-05:00     PG  BUY  0.190597 170.555    32.51 0.0081     0.034
+2026-12-17T16:00:00-05:00     PG SELL -0.190597 171.905   -32.76 0.0082     0.000
+2026-12-17T16:00:00-05:00     KO SELL -0.288118  92.810   -26.74 0.0067     0.000
+2026-12-17T16:00:00-05:00    MCD SELL -0.082884 279.695   -23.18 0.0058     0.000
+2026-12-17T16:00:00-05:00    WMT SELL -0.189177 120.120   -22.72 0.0057     0.000
+2026-12-17T16:00:00-05:00     HD SELL -0.060347 330.115   -19.92 0.0050     0.000
+2026-12-17T16:00:00-05:00    ABT SELL -0.153570 103.700   -15.93 0.0040     0.000
+2026-12-17T16:00:00-05:00    LOW SELL -0.072362 215.620   -15.60 0.0039     0.000
+2026-12-17T16:00:00-05:00    MCD SELL -0.147970 279.695   -41.39 0.0103    0.0000
+2026-12-17T16:00:00-05:00   MDLZ SELL -0.660860  62.620   -41.38 0.0207    0.0000
+2026-12-17T16:00:00-05:00    KMB SELL -0.403633 102.290   -41.29 0.0206    0.0000
+2026-12-17T16:00:00-05:00    EXR SELL -0.265618 155.230   -41.23 0.0206    0.0000
+2026-12-17T16:00:00-05:00     KO SELL -0.443400  92.810   -41.15 0.0103    0.0000
+2026-12-17T16:00:00-05:00     PG SELL -0.239073 171.905   -41.10 0.0103    0.0000
