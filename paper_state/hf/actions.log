@@ -419352,3 +419352,13 @@ Last fills (663 total):
 [paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
 2026-12-17 16:00 SUBMIT close: 1 cls orders (equity est $9,914.50, live px for 98 names)
    NFLX   sell    2 sh @~60.20  target 0.000
+===== 2026-12-17 18:25 UTC alpaca-submit run 50125509979 =====
+
+1 Failed download:
+['TMO']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-16
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+[alpaca] orders for 2026-12-17 16:00:00-05:00 already submitted; nothing to do
