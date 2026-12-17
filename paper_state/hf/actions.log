@@ -419343,3 +419343,12 @@ Last fills (663 total):
 2026-12-17T09:30:00-05:00    MCD  BUY  0.147970 275.5634    40.78 0.0102    0.0412
 2026-12-17T09:30:00-05:00   MDLZ  BUY  0.660860  61.7000    40.78 0.0204    0.0412
 2026-12-17T09:30:00-05:00     PG  BUY  0.239073 170.5550    40.78 0.0102    0.0412
+===== 2026-12-17 18:09 UTC alpaca-submit run 50122221414 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-16
+[paper] today's open set from the 09:30 1m bar for 98/98 names
+[alpaca] NFLX order qb-20261217-0930-NFLX not filled (OrderStatus.EXPIRED)
+2026-12-17 09:30 RECONCILE: 0 fills | equity $9,914.01
+[alpaca] live prices for 98/98 names
+[paper] today's ^VIX, ^VIX3M, ^VIX9D, ^IRX set from the last 1m bar
+2026-12-17 16:00 SUBMIT close: 1 cls orders (equity est $9,914.50, live px for 98 names)
+   NFLX   sell    2 sh @~60.20  target 0.000
