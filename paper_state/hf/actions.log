@@ -418758,3 +418758,55 @@ QUEUE for 2026-12-17: 1 orders (equity est $9,913.31)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-16
 [alpaca] session 2026-12-17 09:30:00-05:00 not over yet; reconcile later
 [alpaca] orders for 2026-12-17 already queued; nothing to do
+===== 2026-12-17 01:26 UTC run 49950422457 (schedule) =====
+
+=== account 'live' ===
+Session 2026-12-16 16:00 already processed (last: 2026-12-16T16:00:00-05:00); nothing fetched.
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+Session 2026-12-16 16:00 already processed (last: 2026-12-16T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-growth' ===
+Session 2026-12-16 16:00 already processed (last: 2026-12-16T16:00:00-05:00); nothing fetched.
+
+=== account 'shadow-wide' ===
+Session 2026-12-16 16:00 already processed (last: 2026-12-16T16:00:00-05:00); nothing fetched.
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     148
+Equity:       $955.37  (start $1,000.00)
+P&L:          $-44.63 (-4.46%)
+SPY B&H same period: -8.62%
+Costs paid:   $13.08
+Realized:     Sharpe -0.99 | MaxDD -13.88% | days 74 | avg |daily| 0.70%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 74 days: live -4.45% vs expected +6.46% +/- 13.99%  (z = -1.56) -> inside the 2-sigma band
+  live positive days 62% (expected 65%) | live daily sd 1.135% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Flat (100% cash).
+
+Last fills (656 total):
+                  session ticker side    shares  price  dollars   cost  target_w
+2026-12-16T16:00:00-05:00    QLD SELL -0.845156  68.65   -58.02 0.0116       0.0
+2026-12-16T16:00:00-05:00     PG SELL -0.193385 172.78   -33.41 0.0084       0.0
+2026-12-16T16:00:00-05:00     KO SELL -0.292489  93.14   -27.24 0.0068       0.0
+2026-12-16T16:00:00-05:00    MCD SELL -0.087598 279.00   -24.44 0.0061       0.0
+2026-12-16T16:00:00-05:00    RTX SELL -0.108382 196.61   -21.31 0.0053       0.0
+2026-12-16T16:00:00-05:00    PEP SELL -0.140084 136.10   -19.07 0.0048       0.0
+2026-12-16T16:00:00-05:00    DIS SELL -0.125072 126.24   -15.79 0.0039       0.0
+2026-12-16T16:00:00-05:00    PFE SELL -0.615875  25.50   -15.70 0.0039       0.0
+2026-12-16T16:00:00-05:00     WM SELL -0.224777 234.32   -52.67 0.0263    0.0000
+2026-12-16T16:00:00-05:00    PLD SELL -0.418951 125.66   -52.65 0.0263    0.0000
+2026-12-16T16:00:00-05:00    MCD SELL -0.187729 279.00   -52.38 0.0131    0.0000
+2026-12-16T16:00:00-05:00   VICI SELL -2.246609  23.28   -52.30 0.0262    0.0000
+2026-12-16T16:00:00-05:00    DUK SELL -0.420843 123.92   -52.15 0.0261    0.0000
+2026-12-16T16:00:00-05:00    YUM SELL -0.315149 164.99   -52.00 0.0260    0.0000
