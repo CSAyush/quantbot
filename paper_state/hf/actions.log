@@ -418754,3 +418754,7 @@ Last fills (656 total):
 2026-12-16 09:30 RECONCILE: 0 fills | equity $9,911.25
 QUEUE for 2026-12-17: 1 orders (equity est $9,913.31)
    NFLX   SELL    2 sh  MOO 2026-12-17
+===== 2026-12-17 01:26 UTC alpaca-submit run 49950400658 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-16
+[alpaca] session 2026-12-17 09:30:00-05:00 not over yet; reconcile later
+[alpaca] orders for 2026-12-17 already queued; nothing to do
