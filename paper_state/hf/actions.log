@@ -418810,3 +418810,7 @@ Last fills (656 total):
 2026-12-16T16:00:00-05:00   VICI SELL -2.246609  23.28   -52.30 0.0262    0.0000
 2026-12-16T16:00:00-05:00    DUK SELL -0.420843 123.92   -52.15 0.0261    0.0000
 2026-12-16T16:00:00-05:00    YUM SELL -0.315149 164.99   -52.00 0.0260    0.0000
+===== 2026-12-17 01:32 UTC alpaca-submit run 49951313162 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-16
+[alpaca] session 2026-12-17 09:30:00-05:00 not over yet; reconcile later
+[alpaca] orders for 2026-12-17 already queued; nothing to do
