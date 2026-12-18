@@ -420336,3 +420336,145 @@ Last fills (670 total):
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
 [alpaca] session 2026-12-18 09:30:00-05:00 not over yet; reconcile later
 [alpaca] orders for 2026-12-18 already queued; nothing to do
+===== 2026-12-18 15:03 UTC run 50321627776 (schedule) =====
+$WBD: possibly delisted; no price data found  (period=1d)
+$KVUE: possibly delisted; no price data found  (period=1d)
+
+2 Failed downloads:
+['WBD', 'KVUE']: possibly delisted; no price data found  (period=1d)
+
+=== account 'live' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+[paper] today's open set from the 09:30 1m bar for 96/98 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-18 09:30 | equity $957.19 | cash $810.52 | long 15% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+  INTC  BUY 0.178024  57.120    10.17 0.0025    0.0106
+   TXN  BUY 0.042595 286.460    12.20 0.0031    0.0127
+  QCOM  BUY 0.081082 166.165    13.47 0.0034    0.0141
+   CAT  BUY 0.032896 565.755    18.61 0.0047    0.0194
+   NKE  BUY 0.701406  33.020    23.16 0.0058    0.0242
+   TMO  BUY 0.041771 708.080    29.58 0.0074    0.0309
+   MDT  BUY 0.424952  92.890    39.47 0.0099    0.0412
+ticker  shares  value  weight
+   CAT  0.0329  18.61  0.0194
+  INTC  0.1780  10.17  0.0106
+   MDT  0.4250  39.47  0.0412
+   NKE  0.7014  23.16  0.0242
+  QCOM  0.0811  13.47  0.0141
+   TMO  0.0418  29.58  0.0309
+   TXN  0.0426  12.20  0.0127
+
+=== account 'alpaca-paper' ===
+[alpaca] handled by the alpaca-submit workflow; skipping
+
+=== account 'shadow-alt' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+[paper] today's open set from the 09:30 1m bar for 96/98 names
+[warn] running 33 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-18 09:30 | equity $956.63 | cash $663.47 | long 31% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+  INTC  BUY 0.355840  57.120    20.33 0.0051    0.0212
+   TXN  BUY 0.085140 286.460    24.39 0.0061    0.0255
+  QCOM  BUY 0.162069 166.165    26.93 0.0067    0.0282
+   CAT  BUY 0.065753 565.755    37.20 0.0093    0.0389
+   NKE  BUY 1.401992  33.020    46.29 0.0116    0.0484
+   TMO  BUY 0.083494 708.080    59.12 0.0148    0.0618
+   MDT  BUY 0.849407  92.890    78.90 0.0197    0.0825
+ticker  shares  value  weight
+   CAT  0.0658  37.20  0.0389
+  INTC  0.3558  20.33  0.0212
+   MDT  0.8494  78.90  0.0825
+   NKE  1.4020  46.29  0.0484
+  QCOM  0.1621  26.93  0.0282
+   TMO  0.0835  59.12  0.0618
+   TXN  0.0851  24.39  0.0255
+
+=== account 'shadow-growth' ===
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+[paper] today's open set from the 09:30 1m bar for 96/98 names
+[warn] running 34 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-18 09:30 | equity $959.20 | cash $845.06 | long 12% short 0% | 7 fills
+ticker side   shares   price  dollars   cost  target_w
+   CAT  BUY 0.028822 565.755    16.31 0.0041     0.017
+  INTC  BUY 0.285477  57.120    16.31 0.0041     0.017
+   MDT  BUY 0.175546  92.890    16.31 0.0041     0.017
+   NKE  BUY 0.493835  33.020    16.31 0.0041     0.017
+  QCOM  BUY 0.098134 166.165    16.31 0.0041     0.017
+   TMO  BUY 0.023029 708.080    16.31 0.0041     0.017
+   TXN  BUY 0.056924 286.460    16.31 0.0041     0.017
+ticker  shares  value  weight
+   CAT  0.0288  16.31   0.017
+  INTC  0.2855  16.31   0.017
+   MDT  0.1755  16.31   0.017
+   NKE  0.4938  16.31   0.017
+  QCOM  0.0981  16.31   0.017
+   TMO  0.0230  16.31   0.017
+   TXN  0.0569  16.31   0.017
+
+=== account 'shadow-wide' ===
+[data] daily OHLCV: 345 tickers, 2010-01-04 -> 2026-12-17
+[paper] today's open set from the 09:30 1m bar for 332/339 names
+[warn] running 34 min after the 09:30 session; fills use the 09:30 print (mild hindsight).
+2026-12-18 09:30 | equity $993.61 | cash $866.42 | long 13% short 0% | 7 fills
+ticker side   shares  price  dollars   cost  target_w
+   AME  BUY 0.072629 232.57    16.89 0.0084     0.017
+  COIN  BUY 0.187974  89.86    16.89 0.0084     0.017
+   FCX  BUY 0.341032  49.53    16.89 0.0084     0.017
+    MU  BUY 0.021172 797.82    16.89 0.0084     0.017
+   NEM  BUY 0.164009 102.99    16.89 0.0084     0.017
+   NKE  BUY 0.511548  33.02    16.89 0.0042     0.017
+  PCAR  BUY 0.165764 101.90    16.89 0.0084     0.017
+ticker  shares  value  weight
+   AMD  0.0089   4.47  0.0045
+   AME  0.0726  16.89  0.0170
+  COIN  0.1880  16.89  0.0170
+   FCX  0.3410  16.89  0.0170
+  HOOD  0.0632   4.48  0.0045
+    MU  0.0212  16.89  0.0170
+   NEM  0.1640  16.89  0.0170
+   NKE  0.5115  16.89  0.0170
+  PCAR  0.1658  16.89  0.0170
+[sync] local paper_state has uncommitted changes; not pulling
+Account:      live
+Profile:      sharpe2
+Inception:    2026-09-01T16:00:00-04:00
+Sessions:     151
+Equity:       $957.19  (start $1,000.00)
+P&L:          $-42.81 (-4.28%)
+SPY B&H same period: -5.88%
+Costs paid:   $13.20
+Realized:     Sharpe -0.95 | MaxDD -13.88% | days 76 | avg |daily| 0.69%
+
+Expectation card (backtest 2010->now, same profile, net of costs):
+  daily mean +0.087% | daily sd 0.813% | positive days 65% | Sharpe 1.59 | MaxDD -14.5% | typical exposure 22%
+  after 76 days: live -4.27% vs expected +6.63% +/- 14.18%  (z = -1.54) -> inside the 2-sigma band
+  live positive days 63% (expected 65%) | live daily sd 1.120% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
+
+Positions:
+  CAT        0.0329 sh
+  INTC       0.1780 sh
+  MDT        0.4250 sh
+  NKE        0.7014 sh
+  QCOM       0.0811 sh
+  TMO        0.0418 sh
+  TXN        0.0426 sh
+
+Last fills (677 total):
+                  session ticker side    shares   price  dollars   cost  target_w
+2026-12-17T16:00:00-05:00    LOW SELL -0.072362 215.620   -15.60 0.0039    0.0000
+2026-12-18T09:30:00-05:00   INTC  BUY  0.178024  57.120    10.17 0.0025    0.0106
+2026-12-18T09:30:00-05:00    TXN  BUY  0.042595 286.460    12.20 0.0031    0.0127
+2026-12-18T09:30:00-05:00   QCOM  BUY  0.081082 166.165    13.47 0.0034    0.0141
+2026-12-18T09:30:00-05:00    CAT  BUY  0.032896 565.755    18.61 0.0047    0.0194
+2026-12-18T09:30:00-05:00    NKE  BUY  0.701406  33.020    23.16 0.0058    0.0242
+2026-12-18T09:30:00-05:00    TMO  BUY  0.041771 708.080    29.58 0.0074    0.0309
+2026-12-18T09:30:00-05:00    MDT  BUY  0.424952  92.890    39.47 0.0099    0.0412
+2026-12-18T09:30:00-05:00   COIN  BUY  0.187974  89.860    16.89 0.0084     0.017
+2026-12-18T09:30:00-05:00    FCX  BUY  0.341032  49.530    16.89 0.0084     0.017
+2026-12-18T09:30:00-05:00     MU  BUY  0.021172 797.820    16.89 0.0084     0.017
+2026-12-18T09:30:00-05:00    NEM  BUY  0.164009 102.990    16.89 0.0084     0.017
+2026-12-18T09:30:00-05:00    NKE  BUY  0.511548  33.020    16.89 0.0042     0.017
+2026-12-18T09:30:00-05:00   PCAR  BUY  0.165764 101.900    16.89 0.0084     0.017
