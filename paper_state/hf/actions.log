@@ -420214,3 +420214,9 @@ Last fills (670 total):
 2026-12-17T16:00:00-05:00    EXR SELL -0.265618 155.230   -41.23 0.0206    0.0000
 2026-12-17T16:00:00-05:00     KO SELL -0.443400  92.810   -41.15 0.0103    0.0000
 2026-12-17T16:00:00-05:00     PG SELL -0.239073 171.905   -41.10 0.0103    0.0000
+===== 2026-12-18 02:25 UTC alpaca-submit run 50209110573 =====
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-17
+[alpaca] NFLX order qb-20261217-1600-NFLX-1527 not filled (OrderStatus.EXPIRED)
+2026-12-17 16:00 RECONCILE: 0 fills | equity $9,915.07
+QUEUE for 2026-12-18: 1 orders (equity est $9,915.07)
+   NFLX   SELL    2 sh  MOO 2026-12-18
