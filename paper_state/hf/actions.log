@@ -421653,6 +421653,10 @@ Last fills (684 total):
 
 1 Failed download:
 ['GE']: OperationalError('database is locked')
+===== 2026-12-21 21:54 UTC run 50907817582 (schedule) =====
+
+1 Failed download:
+['INTC']: OperationalError('database is locked')
 
 === account 'live' ===
 [data] 1 tickers returned no data; retrying in small batches (attempt 1)
@@ -421661,6 +421665,7 @@ CATCH-UP: session 2026-12-21 09:30 was never processed; processing it at its own
 2026-12-21 09:30 | equity $958.18 | cash $958.18 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 52 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 55 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-21 16:00 | equity $958.21 | cash $958.21 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
@@ -421673,6 +421678,7 @@ CATCH-UP: session 2026-12-21 09:30 was never processed; processing it at its own
 2026-12-21 09:30 | equity $958.26 | cash $958.26 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 52 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 55 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-21 16:00 | equity $958.30 | cash $958.30 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
@@ -421682,6 +421688,7 @@ CATCH-UP: session 2026-12-21 09:30 was never processed; processing it at its own
 2026-12-21 09:30 | equity $960.70 | cash $960.70 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 52 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 55 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-21 16:00 | equity $960.73 | cash $960.73 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
@@ -421693,6 +421700,7 @@ ticker  shares  value  weight
    AMD  0.0089   4.50  0.0045
   HOOD  0.0632   4.71  0.0047
 [warn] running 53 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 55 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-21 16:00 | equity $996.26 | cash $987.03 | long 1% short 0% | 0 fills
 ticker  shares  value  weight
    AMD  0.0089   4.49  0.0045
@@ -421713,6 +421721,7 @@ Expectation card (backtest 2010->now, same profile, net of costs):
   after 77 days: live -4.17% vs expected +6.72% +/- 14.27%  (z = -1.53) -> inside the 2-sigma band
   live positive days 64% (expected 65%) | live daily sd 1.113% (expected 0.813%)
   days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~400 (~1.6 years). Judge shape, not sign, before then.
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
   [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
 
 Flat (100% cash).
