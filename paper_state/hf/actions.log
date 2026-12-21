@@ -421645,3 +421645,5 @@ Last fills (684 total):
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-18
 [alpaca] live prices for 98/98 names
 [alpaca] orders for 2026-12-21 09:30:00-05:00 already submitted; nothing to do
+===== 2026-12-21 21:23 UTC alpaca-submit run 50902078687 =====
+16:23 ET is well past the close window; nothing to do.
