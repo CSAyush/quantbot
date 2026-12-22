@@ -3,24 +3,11 @@
   "profile": "sharpe2",
   "notional": 10000.0,
   "starting_cash": 10000.0,
-  "cash": 9794.11,
-  "positions": {
-    "NFLX": 2.0
-  },
+  "cash": 9920.83,
+  "positions": {},
   "inception": "2026-09-14T16:00:00-04:00",
-  "last_session": "2026-12-21T09:30:00-05:00",
-  "sessions_processed": 76,
-  "pending": {
-    "qb-20261222-0930-NFLX": {
-      "symbol": "NFLX",
-      "side": "sell",
-      "qty": 2,
-      "est_price": 63.06999969482422,
-      "target_w": 0.0,
-      "order_id": "20926273-19af-4250-91c5-92d270a3fc37",
-      "stamp": "2026-12-22T09:30:00-05:00",
-      "queued_estimate": true
-    }
-  },
-  "last_submit": "2026-12-18T16:00:00-05:00"
+  "last_session": "2026-12-22T09:30:00-05:00",
+  "sessions_processed": 77,
+  "pending": {},
+  "last_submit": "2026-12-22T16:00:00-05:00"
 }
