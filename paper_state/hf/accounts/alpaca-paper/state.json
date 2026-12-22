@@ -8,17 +8,17 @@
     "NFLX": 2.0
   },
   "inception": "2026-09-14T16:00:00-04:00",
-  "last_session": "2026-12-18T16:00:00-05:00",
-  "sessions_processed": 75,
+  "last_session": "2026-12-21T09:30:00-05:00",
+  "sessions_processed": 76,
   "pending": {
-    "qb-20261221-0930-NFLX": {
+    "qb-20261222-0930-NFLX": {
       "symbol": "NFLX",
       "side": "sell",
       "qty": 2,
-      "est_price": 61.529998779296875,
+      "est_price": 63.06999969482422,
       "target_w": 0.0,
-      "order_id": "e1b233d7-ddb9-4597-9ba0-3a0d57ca5aaa",
-      "stamp": "2026-12-21T09:30:00-05:00",
+      "order_id": "20926273-19af-4250-91c5-92d270a3fc37",
+      "stamp": "2026-12-22T09:30:00-05:00",
       "queued_estimate": true
     }
   },
