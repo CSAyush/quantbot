@@ -424380,3 +424380,10 @@ Last fills (684 total):
 ===== 2026-12-24 03:22 UTC alpaca-submit run 51499473542 =====
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-23
 QUEUE for 2026-12-24: 0 orders (equity est $9,920.83)
+===== 2026-12-24 06:01 UTC alpaca-submit run 51522389120 =====
+
+1 Failed download:
+['JNJ']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-23
+QUEUE for 2026-12-24: 0 orders (equity est $9,920.83)
