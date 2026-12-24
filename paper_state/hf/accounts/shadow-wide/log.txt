@@ -196,3 +196,4 @@
 [2026-12-22 16:26:33 EST] 2026-12-22 16:00 | equity $996.13 | cash $987.14 | long 1% short 0% | 0 fills
 [2026-12-23 10:52:06 EST] 2026-12-23 09:30 | equity $996.20 | cash $987.23 | long 1% short 0% | 0 fills
 [2026-12-23 16:16:45 EST] 2026-12-23 16:00 | equity $996.38 | cash $987.26 | long 1% short 0% | 0 fills
+[2026-12-24 10:45:58 EST] 2026-12-24 09:30 | equity $996.65 | cash $992.34 | long 0% short 0% | 1 fills
