@@ -426353,3 +426353,13 @@ Last fills (684 total):
 2026-12-18T16:00:00-05:00     MU SELL -0.021172 806.37   -17.07 0.0085       0.0
 2026-12-18T16:00:00-05:00    NKE SELL -0.511548  31.75   -16.24 0.0041       0.0
 2026-12-24T09:30:00-05:00   HOOD SELL -0.063171  79.16    -5.00 0.0025       0.0
+===== 2026-12-26 03:06 UTC alpaca-submit run 51887868341 =====
+$^VIX: possibly delisted; no price data found  (period=1d)
+
+1 Failed download:
+['^VIX']: possibly delisted; no price data found  (period=1d)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-24
+[paper] WARNING: no live ^VIX print for today; yesterday's VIX carried forward (the ts_reversal gate may differ from the backtest tonight)
+[paper] official close present for only 0/98 names; using 1m bars for the rest
+[paper] 1m bars returned are not from today; today's prints stay missing
+QUEUE for 2026-12-28: 0 orders (equity est $9,920.83)
