@@ -426590,11 +426590,19 @@ Last fills (684 total):
 
 === account 'live' ===
 [data] 1 tickers returned no data; retrying in small batches (attempt 1)
+===== 2026-12-28 23:35 UTC run 52409102977 (schedule) =====
+$CAT: possibly delisted; no price data found  (1d 2010-01-01 -> 2026-12-28)
+
+1 Failed download:
+['CAT']: possibly delisted; no price data found  (1d 2010-01-01 -> 2026-12-28)
+
+=== account 'live' ===
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-28
 CATCH-UP: session 2026-12-28 09:30 was never processed; processing it at its own print before 2026-12-28 16:00
 2026-12-28 09:30 | equity $958.97 | cash $958.97 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 152 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 155 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-28 16:00 | equity $959.00 | cash $959.00 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
@@ -426607,15 +426615,18 @@ CATCH-UP: session 2026-12-28 09:30 was never processed; processing it at its own
 2026-12-28 09:30 | equity $959.06 | cash $959.06 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 152 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 155 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-28 16:00 | equity $959.09 | cash $959.09 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
 === account 'shadow-growth' ===
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-28
 CATCH-UP: session 2026-12-28 09:30 was never processed; processing it at its own print before 2026-12-28 16:00
 2026-12-28 09:30 | equity $961.50 | cash $961.50 | long 0% short 0% | 0 fills
 Flat (100% cash).
 [warn] running 153 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 156 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-28 16:00 | equity $961.53 | cash $961.53 | long 0% short 0% | 0 fills
 Flat (100% cash).
 
@@ -426626,6 +426637,7 @@ CATCH-UP: session 2026-12-28 09:30 was never processed; processing it at its own
 ticker  shares  value  weight
    AMD  0.0089   4.21  0.0042
 [warn] running 153 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
+[warn] running 156 min after the 16:00 session; fills use the 16:00 print (mild hindsight).
 2026-12-28 16:00 | equity $997.15 | cash $992.85 | long 0% short 0% | 0 fills
 ticker  shares  value  weight
    AMD  0.0089   4.31  0.0043
@@ -426645,6 +426657,9 @@ Expectation card (backtest 2010->now, same profile, net of costs):
   after 81 days: live -4.09% vs expected +7.06% +/- 14.63%  (z = -1.52) -> inside the 2-sigma band
   live positive days 65% (expected 65%) | live daily sd 1.084% (expected 0.813%)
   days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~401 (~1.6 years). Judge shape, not sign, before then.
+  after 81 days: live -4.09% vs expected +7.07% +/- 14.63%  (z = -1.53) -> inside the 2-sigma band
+  live positive days 65% (expected 65%) | live daily sd 1.084% (expected 0.813%)
+  days of live data before a Sharpe of 1.59 is distinguishable from 0 at 2 sigma: ~400 (~1.6 years). Judge shape, not sign, before then.
   [warn] 1 scheduled session(s) not processed since inception, latest: 2026-09-28 09:30
 
 Flat (100% cash).
