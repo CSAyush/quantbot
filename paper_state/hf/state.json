@@ -1,9 +1,9 @@
 {
-  "cash": 959.001508244703,
+  "cash": 959.0840232889639,
   "starting_cash": 1000,
   "profile": "sharpe2",
   "inception": "2026-09-01T16:00:00-04:00",
   "positions": {},
-  "last_session": "2026-12-28T16:00:00-05:00",
-  "sessions_processed": 162
+  "last_session": "2026-12-29T09:30:00-05:00",
+  "sessions_processed": 163
 }
