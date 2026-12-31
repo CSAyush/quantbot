@@ -1,11 +1,11 @@
 {
-  "cash": 993.166163810156,
+  "cash": 993.1978820218526,
   "starting_cash": 1000,
   "profile": "growth-wide",
   "inception": "2026-09-02T16:00:00-04:00",
   "positions": {
     "AMD": 0.008895412078792615
   },
-  "last_session": "2026-12-31T09:30:00-05:00",
-  "sessions_processed": 165
+  "last_session": "2026-12-31T16:00:00-05:00",
+  "sessions_processed": 166
 }

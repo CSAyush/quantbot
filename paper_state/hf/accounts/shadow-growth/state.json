@@ -1,9 +1,9 @@
 {
-  "cash": 961.8371140003106,
+  "cash": 961.8678316730538,
   "starting_cash": 1000.0,
   "profile": "growth",
   "inception": "2026-09-17T09:30:00-04:00",
   "positions": {},
-  "last_session": "2026-12-31T09:30:00-05:00",
-  "sessions_processed": 146
+  "last_session": "2026-12-31T16:00:00-05:00",
+  "sessions_processed": 147
 }
