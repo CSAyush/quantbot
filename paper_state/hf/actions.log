@@ -430041,3 +430041,10 @@ Last fills (684 total):
 ===== 2027-01-01 00:45 UTC alpaca-submit run 53064110862 =====
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-31
 QUEUE for 2027-01-04: 0 orders (equity est $9,920.83)
+===== 2027-01-01 00:53 UTC alpaca-submit run 53065081913 =====
+
+1 Failed download:
+['^VIX9D']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-31
+QUEUE for 2027-01-04: 0 orders (equity est $9,920.83)
