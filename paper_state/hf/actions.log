@@ -430048,3 +430048,10 @@ QUEUE for 2027-01-04: 0 orders (equity est $9,920.83)
 [data] 1 tickers returned no data; retrying in small batches (attempt 1)
 [data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-31
 QUEUE for 2027-01-04: 0 orders (equity est $9,920.83)
+===== 2027-01-01 01:26 UTC alpaca-submit run 53068799997 =====
+
+1 Failed download:
+['INTC']: OperationalError('database is locked')
+[data] 1 tickers returned no data; retrying in small batches (attempt 1)
+[data] daily OHLCV: 102 tickers, 2010-01-04 -> 2026-12-31
+QUEUE for 2027-01-04: 0 orders (equity est $9,920.83)
